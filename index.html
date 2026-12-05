@@ -3,35 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1033">
 <title>Gigs Plan</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2ef;--card:#fff;--card2:#f3f6f3;--tx:#11211a;--mu:#5f7168;--bd:#e0e7e1;--wa:#1faa59;--waD:#128c4a;--gold:#c48300;--goldBg:#fff6dc;--red:#d63a3a;--redBg:#fdecec;--blue:#1c6ed6;--blueBg:#e7f0ff;--org:#e8590c;--orgBg:#fff0e6;--ac:#075e54;--ink:#0b2e25;--sh:0 1px 2px rgba(16,40,28,.05),0 8px 28px rgba(16,40,28,.07);--r:20px}
-[data-theme=dark]{--bg:#0a110e;--card:#121c18;--card2:#18251f;--tx:#e6f1eb;--mu:#8ea79b;--bd:#22332b;--goldBg:#2b2310;--redBg:#2d1616;--blueBg:#11203a;--orgBg:#2d1c10;--ac:#25d366;--ink:#06120e;--sh:none}
+:root{--bg:#edf2fa;--card:#fff;--card2:#f1f5fc;--tx:#0e1a2e;--mu:#5b6b85;--bd:#dde5f1;--wa:#1d6fe0;--waD:#1557b8;--ok:#1f9d55;--gold:#c48300;--goldBg:#fff6dc;--red:#d63a3a;--redBg:#fdecec;--blue:#1c6ed6;--blueBg:#e7f0ff;--org:#e8590c;--orgBg:#fff0e6;--ac:#0b3d91;--ink:#0a1f44;--sh:0 1px 2px rgba(14,30,60,.05),0 8px 28px rgba(14,30,60,.08);--r:20px}
+[data-theme=dark]{--bg:#080d18;--card:#101a2c;--card2:#16233a;--tx:#e5edf9;--mu:#8d9fbd;--bd:#22314d;--wa:#3b86f0;--waD:#2a6fd6;--goldBg:#2b2310;--redBg:#2d1616;--blueBg:#11203a;--orgBg:#2d1c10;--ac:#4c9dff;--ink:#050c18;--sh:none}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7;padding-bottom:70px;transition:background .3s}
 button,input,textarea,select{font:inherit;color:inherit}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 /* hero */
-.hero{position:relative;overflow:hidden;color:#fff;padding:28px 0 30px;background:#062e27}
-.hero::before{content:"";position:absolute;inset:-40%;background:radial-gradient(40% 40% at 20% 30%,#25d36655,transparent 70%),radial-gradient(35% 35% at 80% 20%,#128c7e88,transparent 70%),radial-gradient(30% 30% at 60% 90%,#c4830044,transparent 70%);filter:blur(10px)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:28px 0 30px;background:#061633}
+.hero::before{content:"";position:absolute;inset:-40%;background:radial-gradient(40% 40% at 20% 30%,#3b86f066,transparent 70%),radial-gradient(35% 35% at 80% 20%,#1d4fd888,transparent 70%),radial-gradient(30% 30% at 60% 90%,#22c3ee44,transparent 70%);filter:blur(10px)}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(#000,transparent)}
 .hero .wrap{position:relative;z-index:1}
 .hd{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.logo{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,#25d366,#128c7e);display:grid;place-items:center;flex:none;box-shadow:0 8px 24px #25d36655}
+.logo{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,#4c9dff,#1d4fd8);display:grid;place-items:center;flex:none;box-shadow:0 8px 24px #3b86f055}
 .logo svg{width:30px;height:30px;fill:#fff}
 h1{font-size:27px;font-weight:900;line-height:1.25;letter-spacing:-.3px}
 .sub{opacity:.8;font-size:14.5px}
 .hbtns{margin-inline-start:auto;display:flex;gap:8px}
 .thm{width:44px;height:44px;border-radius:13px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.1);cursor:pointer;font-size:18px;color:#fff;backdrop-filter:blur(6px)}
 .count{margin-top:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:14px 18px;backdrop-filter:blur(8px)}
-.count .big{font-size:46px;font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#b8f5d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.count .big{font-size:46px;font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#b9d6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .count .lab{font-size:13.5px;opacity:.85;line-height:1.4}
 .count .lab b{display:block;font-size:16px;opacity:1}
 .tbar{flex:1;min-width:220px}
 .tbar .tr{height:10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
-.tbar .tr i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#25d366,#ffd43b)}
+.tbar .tr i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4c9dff,#22c3ee)}
 .tbar .tl{display:flex;justify-content:space-between;font-size:12px;opacity:.75;margin-top:5px}
 /* kpis */
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-58px;position:relative;z-index:2}
@@ -47,8 +48,8 @@ h1{font-size:27px;font-weight:900;line-height:1.25;letter-spacing:-.3px}
 .tabs{display:flex;gap:6px;margin-top:16px;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:6px;box-shadow:var(--sh);position:sticky;top:8px;z-index:30;overflow-x:auto;scrollbar-width:none}
 .tab{flex:1;white-space:nowrap;padding:10px 14px;border-radius:13px;border:0;background:transparent;cursor:pointer;font-weight:800;font-size:14px;color:var(--mu);transition:.18s}
 .tab:hover{color:var(--tx);background:var(--card2)}
-.tab.on{background:var(--ac);color:#fff;box-shadow:0 6px 16px #075e5440}
-[data-theme=dark] .tab.on{color:#06281a}
+.tab.on{background:var(--ac);color:#fff;box-shadow:0 6px 16px #0b3d9140}
+[data-theme=dark] .tab.on{color:#051530}
 .tab small{font-weight:700;opacity:.8}
 .view{display:none;animation:fade .25s}
 .view.on{display:block}
@@ -68,12 +69,12 @@ h1{font-size:27px;font-weight:900;line-height:1.25;letter-spacing:-.3px}
 .btn.pri{background:var(--wa);border-color:var(--wa);color:#fff}
 .btn.pri:hover{background:var(--waD)}
 .btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
-[data-theme=dark] .btn.dark{background:#25d366;color:#06281a;border-color:#25d366}
+[data-theme=dark] .btn.dark{background:#4c9dff;color:#051530;border-color:#4c9dff}
 .btn.sm{padding:5px 10px;font-size:12px;border-radius:10px}
 .chip{padding:5px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);cursor:pointer;font-weight:700;font-size:13px;white-space:nowrap;transition:.15s}
 .chip:hover{border-color:var(--wa)}
 .chip.on{background:var(--ac);border-color:var(--ac);color:#fff}
-[data-theme=dark] .chip.on{color:#06281a}
+[data-theme=dark] .chip.on{color:#051530}
 .chip small{opacity:.7}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .row+.row{margin-top:10px}
@@ -81,7 +82,7 @@ h1{font-size:27px;font-weight:900;line-height:1.25;letter-spacing:-.3px}
 .tag{font-size:11.5px;padding:1px 9px;border-radius:7px;background:var(--card2);color:var(--mu);font-weight:700;white-space:nowrap}
 .tag.g{background:var(--goldBg);color:var(--gold)}
 .tag.today,.tag.low{background:var(--redBg);color:var(--red)}
-.tag.ok{background:color-mix(in srgb,var(--wa) 14%,transparent);color:var(--wa)}
+.tag.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
 .tag.bl{background:var(--blueBg);color:var(--blue)}
 .tag.or{background:var(--orgBg);color:var(--org)}
 .hint{color:var(--mu);font-size:13px;background:var(--card2);border-radius:12px;padding:10px 12px}
@@ -188,21 +189,21 @@ label.tg input{accent-color:var(--wa)}
 .cch h3{font-size:15.5px;font-weight:900;line-height:1.3}
 .cch p{color:var(--mu);font-size:12.5px}
 .ccb{padding:12px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
-.ccb textarea{width:100%;min-height:230px;padding:12px;border-radius:14px;border:1px solid var(--bd);background:#e9f7ee;color:#111;outline:0;resize:vertical;line-height:1.75;font-size:13.5px}
-[data-theme=dark] .ccb textarea{background:#0f2a22;color:#e9edef}
+.ccb textarea{width:100%;min-height:230px;padding:12px;border-radius:14px;border:1px solid var(--bd);background:#eef4ff;color:#111;outline:0;resize:vertical;line-height:1.75;font-size:13.5px}
+[data-theme=dark] .ccb textarea{background:#0f1d36;color:#e9edef}
 .ccf{padding:0 16px 14px;display:flex;gap:8px;flex-wrap:wrap}
 /* modals */
-.md{position:fixed;inset:0;background:rgba(5,20,12,.55);backdrop-filter:blur(5px);display:none;align-items:flex-start;justify-content:center;padding:4vh 14px;z-index:50;overflow:auto}
+.md{position:fixed;inset:0;background:rgba(5,12,30,.55);backdrop-filter:blur(5px);display:none;align-items:flex-start;justify-content:center;padding:4vh 14px;z-index:50;overflow:auto}
 .md.on{display:flex}
 .mb{background:var(--card);border-radius:22px;width:min(560px,100%);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .mb.wide{width:min(780px,100%)}
 .mb h3{display:flex;align-items:center;gap:8px;font-size:17px;padding:14px 18px;background:var(--ac);color:#fff}
-[data-theme=dark] .mb h3{color:#06281a}
+[data-theme=dark] .mb h3{color:#051530}
 .mb h3 .x{margin-inline-start:auto;background:rgba(255,255,255,.2);border:0;color:inherit}
-.chatbg{background:#e5ddd5;padding:18px;background-image:radial-gradient(rgba(0,0,0,.04) 1px,transparent 1px);background-size:14px 14px}
-[data-theme=dark] .chatbg{background-color:#0b141a}
-.pv{white-space:pre-wrap;background:#dcf8c6;color:#111;border-radius:12px 0 12px 12px;padding:10px 12px;font-size:14px;max-height:55vh;overflow:auto;box-shadow:0 1px 1px rgba(0,0,0,.1);margin-inline-start:auto;max-width:92%;word-break:break-word}
-[data-theme=dark] .pv{background:#005c4b;color:#e9edef}
+.chatbg{background:#e3eaf5;padding:18px;background-image:radial-gradient(rgba(0,0,0,.04) 1px,transparent 1px);background-size:14px 14px}
+[data-theme=dark] .chatbg{background-color:#0a1222}
+.pv{white-space:pre-wrap;background:#d8e8ff;color:#111;border-radius:12px 0 12px 12px;padding:10px 12px;font-size:14px;max-height:55vh;overflow:auto;box-shadow:0 1px 1px rgba(0,0,0,.1);margin-inline-start:auto;max-width:92%;word-break:break-word}
+[data-theme=dark] .pv{background:#1a3f7a;color:#e9edef}
 .mb .foot{padding:12px 18px;display:flex;gap:8px;flex-wrap:wrap}
 .mb .bd{padding:14px 18px}
 .mb label{display:block;font-weight:800;margin:12px 0 4px;font-size:14px}
@@ -214,7 +215,7 @@ label.tg input{accent-color:var(--wa)}
 .seg button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px}
 .kv span{color:var(--mu);font-weight:700}
-.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#075e54;color:#fff;padding:10px 22px;border-radius:99px;font-weight:800;opacity:0;transition:.3s;pointer-events:none;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0b3d91;color:#fff;padding:10px 22px;border-radius:99px;font-weight:800;opacity:0;transition:.3s;pointer-events:none;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .toast.on{opacity:1}
 @media(max-width:760px){h1{font-size:21px}.count .big{font-size:36px}.list,.grid3{grid-template-columns:1fr}.fr{grid-template-columns:120px 1fr 36px}.tab{flex:none}#gChips,#fChips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}}
 @media print{.tabs,.hero .hbtns,.btn,.panel{display:none!important}.view{display:block!important}}
@@ -224,6 +225,90 @@ label.tg input{accent-color:var(--wa)}
 [dir=ltr] .ph2{text-align:left}[dir=ltr] .phh .st{text-align:right}[dir=ltr] .fr b{text-align:right}
 [dir=ltr] th,[dir=ltr] td{text-align:left}[dir=ltr] .gcard h3{text-align:left}
 .it .go{flex:none}
+/* ====== Modern theme v2 ====== */
+:root{--bg:#f4f5fb;--card:#ffffff;--card2:#f3f4fa;--tx:#151832;--mu:#6b7193;--bd:#e7e9f3;
+ --wa:#6366f1;--waD:#4f46e5;--ac:#6366f1;--ac2:#8b5cf6;--cy:#06b6d4;--ink:#151832;--ok:#10b981;
+ --grad:linear-gradient(135deg,#6366f1 0%,#8b5cf6 55%,#d946ef 100%);
+ --gold:#c27c0e;--goldBg:#fff7e6;--red:#e11d48;--redBg:#ffe9ee;--blue:#2563eb;--blueBg:#e8efff;--org:#ea580c;--orgBg:#fff1e7;
+ --sh:0 1px 2px rgba(21,24,50,.04),0 10px 30px -8px rgba(60,64,140,.14);--r:22px}
+[data-theme=dark]{--bg:#0b0d18;--card:#13162a;--card2:#1b1f38;--tx:#eceefd;--mu:#9aa0c7;--bd:#262b4a;
+ --wa:#818cf8;--waD:#6366f1;--ac:#818cf8;--ink:#05060d;--goldBg:#2a2310;--redBg:#2e1420;--blueBg:#141f3d;--orgBg:#2d1a10;--sh:0 10px 30px -10px rgba(0,0,0,.6)}
+body{background:var(--bg);background-image:radial-gradient(60% 40% at 100% 0%,rgba(139,92,246,.09),transparent 60%),radial-gradient(50% 35% at 0% 30%,rgba(6,182,212,.07),transparent 60%);background-attachment:fixed}
+::selection{background:#c7d2fe}
+/* hero */
+.hero{background:#0f1033;padding:30px 0 34px;border-radius:0 0 32px 32px;margin-bottom:6px}
+.hero::before{inset:-30%;background:radial-gradient(35% 45% at 15% 20%,#6366f1cc,transparent 70%),radial-gradient(30% 40% at 85% 10%,#d946ef99,transparent 70%),radial-gradient(35% 40% at 70% 100%,#06b6d488,transparent 70%);filter:blur(30px);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(4%,3%,0) scale(1.05)}}
+.hero::after{background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(#000,transparent 85%)}
+.logo{background:linear-gradient(135deg,#fff3,#fff1);border:1px solid #fff4;backdrop-filter:blur(8px);box-shadow:0 10px 30px #0004;border-radius:18px}
+h1{font-size:30px;background:linear-gradient(90deg,#fff,#e0e7ff 60%,#a5f3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{opacity:.85}
+.thm{border-radius:14px;background:#ffffff14;border-color:#ffffff2e;transition:.2s}.thm:hover{background:#ffffff26}
+.count{background:#ffffff12;border-color:#ffffff24;border-radius:24px;box-shadow:inset 0 1px 0 #ffffff1f}
+.count .big{font-size:52px;background:linear-gradient(180deg,#fff,#c4b5fd);-webkit-background-clip:text;background-clip:text}
+.tbar .tr{height:12px;background:#ffffff1c}
+.tbar .tr i{background:linear-gradient(90deg,#22d3ee,#818cf8,#e879f9);box-shadow:0 0 16px #a78bfa99}
+/* tabs */
+.tabs{background:color-mix(in srgb,var(--card) 80%,transparent);backdrop-filter:blur(14px) saturate(1.4);border-radius:20px;padding:6px;box-shadow:0 8px 30px -12px rgba(60,64,140,.25)}
+.tab{border-radius:14px;font-weight:800}
+.tab.on{background:var(--grad);color:#fff;box-shadow:0 8px 20px -6px #7c3aed88}
+[data-theme=dark] .tab.on{color:#fff}
+/* sections & boxes */
+.sh h2{font-size:20px;letter-spacing:-.2px}
+.box,.ph,.gcard,.cc,.panel,.stc{border-radius:var(--r);border-color:var(--bd);box-shadow:var(--sh)}
+.box,.gcard,.cc{transition:transform .2s,box-shadow .2s}
+.gcard:hover,.cc:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(80,70,200,.28)}
+.ph.cur{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,var(--grad) border-box;border:1.5px solid transparent;box-shadow:0 18px 40px -16px #7c3aed55}
+.phh .num{border-radius:14px;box-shadow:0 8px 18px -6px currentColor}
+.it{background:var(--card2);border:1px solid transparent;transition:.15s}.it:hover{border-color:var(--bd);background:var(--card)}
+.in{background:var(--card2);border-radius:14px}
+.m .pr i,.fr .bar i{background-image:linear-gradient(90deg,rgba(255,255,255,.25),transparent)}
+.fr .bar{height:26px;border-radius:10px}.fr .bar i{border-radius:10px}
+.stk{height:10px;gap:2px;background:transparent}.stk i{border-radius:99px}
+th{text-transform:none;letter-spacing:.2px}
+tr:hover td{background:var(--card2)}
+/* buttons */
+.btn{border-radius:12px;transition:.18s}
+.btn:hover{border-color:var(--ac);color:var(--ac);transform:translateY(-1px)}
+.btn.pri,.wa{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 18px -8px #7c3aedaa}
+.btn.pri:hover,.wa:hover{background:var(--grad);filter:brightness(1.08);color:#fff;box-shadow:0 12px 24px -8px #7c3aedcc}
+.btn.dark{background:#151832;border-color:#151832}
+[data-theme=dark] .btn.dark{background:linear-gradient(135deg,#22d3ee,#818cf8);color:#05060d;border:0}
+.chip{border-radius:12px;background:var(--card)}
+.chip:hover{border-color:var(--ac);color:var(--ac)}
+.chip.on{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 6px 14px -6px #7c3aed99}
+[data-theme=dark] .chip.on{color:#fff}
+.camp{background:var(--card2);border-radius:16px}
+.camp button.on{background:var(--card);color:var(--ac);box-shadow:0 4px 14px -4px rgba(80,70,200,.3)}
+.ic{border-radius:12px;transition:.15s}.ic:hover{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 8%,var(--card))}
+.srch input{border-radius:14px}.srch input:focus{border-color:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 15%,transparent)}
+/* student cards */
+.stc{border-inline-start:0;padding:14px;overflow:hidden}
+.stc::before{content:"";position:absolute;inset-inline-start:0;top:14px;bottom:14px;width:4px;border-radius:99px;background:var(--sc)}
+.stc:hover{transform:translateY(-3px);box-shadow:0 20px 40px -18px rgba(80,70,200,.35)}
+.stc.sent{opacity:.55;filter:saturate(.6)}
+.stc.grad{background:linear-gradient(160deg,var(--goldBg),var(--card) 60%)}
+.av{box-shadow:0 6px 14px -6px #0006}
+.gb .s i{width:18px;height:8px}.gb .s i.f{background:linear-gradient(90deg,#f59e0b,#f97316)}
+.tag{border-radius:8px;padding:2px 9px}
+.ghd .when{background:var(--card);border:1px solid var(--bd)}
+.ghd h2{font-size:18px}
+/* compose */
+.ccb textarea{background:#f5f3ff;border-color:#e4e0ff;border-radius:16px}
+[data-theme=dark] .ccb textarea{background:#171a33;border-color:#2a2f55;color:#e5e7ff}
+.ccb textarea:focus{outline:0;border-color:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 14%,transparent)}
+/* modals */
+.md{background:rgba(12,14,40,.5);backdrop-filter:blur(8px)}
+.mb{border-radius:26px;border:1px solid var(--bd)}
+.mb h3{background:var(--grad);color:#fff}
+[data-theme=dark] .mb h3{color:#fff}
+.mb h4{color:var(--ac)}
+.seg button{border-radius:12px}.seg button.on{background:var(--grad);border-color:transparent;color:#fff}
+.chatbg{background:#eef0fb;background-image:radial-gradient(rgba(99,102,241,.08) 1px,transparent 1px)}
+[data-theme=dark] .chatbg{background-color:#0d1022}
+.pv{background:#e7e5ff;border-radius:16px 4px 16px 16px}
+[data-theme=dark] .pv{background:#2e2a6b;color:#eceefd}
+.toast{background:var(--grad);box-shadow:0 14px 30px -10px #7c3aedaa}
 </style>
 </head>
 <body>
@@ -263,7 +348,8 @@ label.tg input{accent-color:var(--wa)}
 
   <section class="view" id="v-students">
     <div class="panel">
-      <div class="row"><span class="lbl" data-t="lMsg"></span>        <button class="btn dark" id="nextBtn" data-t="next"></button></div>
+      <div class="row"><span class="lbl" data-t="lMsg"></span><div class="camp" id="camp" style="flex:1;max-width:640px"><button data-c="outlier" data-t="cOut"></button><button data-c="status" data-t="cSt"></button><button data-c="deadline" data-t="cDl"></button></div>
+        <button class="btn dark" id="nextBtn" data-t="next"></button></div>
       <div class="row"><span class="lbl" data-t="lGrp"></span><div class="row" id="gChips" style="margin:0"></div></div>
       <div class="row"><span class="lbl" data-t="lStage"></span><div class="row" id="fChips" style="margin:0"></div></div>
       <div class="row">
@@ -306,20 +392,20 @@ label.tg input{accent-color:var(--wa)}
 <div class="toast" id="toast"></div>
 
 <script>
-const DATA={"st": [{"id": "21042183", "ar": "عمر خالد ابراهيم احمد", "en": "Omar Khalid Ibrahim Ahmed", "ph": "01005346583", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 83, "risk": "Critical", "sv": "fix", "lk": 5, "dn": 1, "nc": 3, "fx": ["اسم الحساب لازم يكون نفس اسمك المسجل في المنحة", "سعر البداية لازم يكون بين 3$ و7$"], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21095386", "ar": "مي بهاء الدين محمود مدكور", "en": "Mai Bahaaeldin Mahmoud Madkour", "ph": "01552299259", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 40, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21121446", "ar": "رودينا محمد حسين احمد", "en": "Rodayna Mohamed Hussin Ahmed", "ph": "01033945552", "g": "ONL5_DRT1_S1", "grad": false, "gr": "1/3", "att": 100, "risk": "Critical", "sv": "pend", "lk": 3, "dn": 0, "nc": 0, "fx": [], "ga": 1, "jp": "Digital Marketing Specialist"}, {"id": "21123051", "ar": "محمد عماد محمد حمادة", "en": "Mohamed Emad Mohamed Hamada", "ph": "01207862066", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 80, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21124443", "ar": "انجي علاء ابراهيم المليجي", "en": "Enjy Alaa Ebrahim Elmiligy", "ph": "01272256974", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 40, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21130803", "ar": "نورهان نشأت سمير مجلع", "en": "Nourhan Nashat Samir Meglaa", "ph": "01552263154", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21133904", "ar": "ماجدة عماد سيد احمد علم الدين", "en": "Magda Emad sayed ahmed alm eldine", "ph": "01155434881", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "done", "lk": 5, "dn": 4, "nc": 1, "fx": ["الخدمة مش ظاهرة (متوقفة أو محذوفة) — لازم تكون خدمة عامة ونشطة"], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21134379", "ar": "فيفيان مجدى فوزى شبيب", "en": "Vivian Magdy Fawzy Shabeb", "ph": "01221822668", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": ["المنصة دي مش مقبولة لأن الخدمة مفيهاش سعر محدد"], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21150100", "ar": "أمنية شاكر عباس عبدالحميد", "en": "Omnia Shaker Abass Abdelhamed", "ph": "01050545199", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21149937", "ar": "عبدالرحمن جمال إبراهيم عبدالعزيز", "en": "Abdelrahman Gamal Ibrahim Abdelaziz", "ph": "01023521246", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21150026", "ar": "معاذ مجدي درديري حسن عوينه", "en": "Moaz Magdi Dardiri Hassan Owina", "ph": "01032845760", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21150533", "ar": "ضياء صبحي حسني غراب", "en": "Dyaa Sobhey Hosney Ghorab", "ph": "01030843720", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21151053", "ar": "ملك خيرى احمد حسن", "en": "Malak Khairy Ahmed Hassan", "ph": "01123258794", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 40, "risk": "Critical", "sv": "pend", "lk": 3, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21154868", "ar": "مريم محمد عبد الجليل مدين", "en": "Mariam Mohamed Abdelgelil Madian", "ph": "01144964552", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 60, "risk": "Critical", "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": ["سعر البداية لازم يكون بين 3$ و7$"], "ga": 3, "jp": "Digital Marketing Specialist"}, {"id": "21154883", "ar": "بسنت طارق السيد بسيوني", "en": "Basant Tarek Alsayed Basiony", "ph": "01553693176", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21155025", "ar": "سلفيا ماجد حليم قلدس", "en": "sylvia maged halim kalds", "ph": "01289986233", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21156383", "ar": "سندس علي زايد محمد", "en": "Sondos Ali Zayed Mohamed", "ph": "01114359503", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": ["سعر البداية لازم يكون بين 3$ و7$"], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21158334", "ar": "كاترين اشرف زخاري يوسف", "en": "catherine ashraf zkhary yousef", "ph": "01272792719", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 33, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21159155", "ar": "سهيل ياسر شعبان محمد", "en": "SOHAIL YASSER shaaban mohamed", "ph": "01033716485", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 80, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21161554", "ar": "اسامه ايمن شعبان عطوه", "en": "Osama Ayman Shaban Atwa", "ph": "01030758682", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21162084", "ar": "اسراء احمد عبدالسميع الغوري", "en": "Esraa Ahmed Abdelsamia Elghory", "ph": "01142417759", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21163378", "ar": "معاذ محمدخير فهمي محمد", "en": "Moaaz Mohamed Khair Fahmy Mohamed", "ph": "01034547060", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 80, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21167158", "ar": "هاجر ناجح عبدالمجيد عبدالرحمن", "en": "Hager Nagih Abdelmageed Abdelrahman", "ph": "01115209581", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 50, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21168219", "ar": "منة عبد المنجد عبد الرحمن محمد", "en": "Menna Abd Elmonged Abd Alrahman Mohammed", "ph": "01061098983", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 33, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21168726", "ar": "عبدالرحمن طلال رضا عواره", "en": "Abdelrhman Talal Reda Awara", "ph": "01007997467", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "pend", "lk": 6, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21170391", "ar": "رامى خالد محمود محمد", "en": "Ramy Khaled Mahmoud Mohamed", "ph": "01126868303", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 40, "risk": "Critical", "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21170560", "ar": "فاطمه علاءالدين ربيع ابراهيم", "en": "Fatma Alaa Eldin Rabie Ibrahim", "ph": "01098931644", "g": "ONL5_DRT1_S1", "grad": false, "gr": "2/3", "att": 60, "risk": "Critical", "sv": "done", "lk": 5, "dn": 4, "nc": 1, "fx": ["سعر البداية لازم يكون بين 3$ و7$"], "ga": 2, "jp": "Digital Marketing Specialist"}, {"id": "21172627", "ar": "دعاء ياسر السيد السبقي", "en": "Doaa Yasser Elsayed Elsabaky", "ph": "01092407931", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21173074", "ar": "فاطمه ابراهيم عبدالعال محمود", "en": "fatma Ebrahim abdel Aal Mahmoud", "ph": "01067003814", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 83, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21173184", "ar": "فادي انسي نان بشاي", "en": "Fady Onsy Nan Beshay", "ph": "01551797986", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21173231", "ar": "جنا أحمد ابراهيم خليل", "en": "Gana Ahmed Ibraheem Khalil", "ph": "01023542110", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21063497", "ar": "يوسف محمد مرسى بيومى", "en": "Youssef Mohamed Morsy Bayumi", "ph": "01113384641", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 17, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21066412", "ar": "ساره نشأت مكرم فهمى", "en": "Sara Nashat Makram Fahmy", "ph": "01025269562", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21068192", "ar": "عبدالرحمن محمد عبدالرحيم علي", "en": "Abdelrahman Mohamed Abdelrahim Ali", "ph": "01115941651", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 0, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21071718", "ar": "أبواليزيد خالد أبواليزيد عمارة", "en": "Aboelyzeed Khaled Aboelyzeed Omara", "ph": "01554848572", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21092290", "ar": "مينا وليم عبدالملاك ساويرس", "en": "Mina William Abdelmalak Sawiris", "ph": "01061107969", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 60, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21098654", "ar": "اروي احمد حلمي عبدالحفيظ", "en": "Arwa Ahmed Helmy Abdel Hafeez", "ph": "01028588009", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 33, "risk": "Critical", "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21178962", "ar": "ابراهيم احمد ابراهيم الحاوي", "en": "Ibrahim Ahmed Ibrahim Elhawy", "ph": "01038678048", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 80, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21179003", "ar": "مها احمد فتحى السيد", "en": "Maha Ahmed Fathy ELSayed", "ph": "01025468991", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 60, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21179018", "ar": "خالد الوليد اسماعيل شرف الدين", "en": "Khaled Elwalid Ismail Sharafelden", "ph": "01121245360", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 40, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21155436", "ar": "رجاء محمد فتحي ابراهيم", "en": "Ragaa Mohamed Fathy Ibrahim", "ph": "01092500688", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "done", "lk": 4, "dn": 3, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21173294", "ar": "شهد وليد عبدالمنعم حسين", "en": "Shahd Walid Abdelmoniem Hussein", "ph": "01093322627", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21149649", "ar": "مرام ايمن حسن امين", "en": "Maram Aiman Hassan Amin", "ph": "01017827162", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21177289", "ar": "عمر محمد فاروق الامام", "en": "Omar Mohamed Farouk Elemam", "ph": "01208984464", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21177568", "ar": "محمد أحمد شعبان هاشم", "en": "Mohammed Ahmed Shaaban Hashem", "ph": "01092794535", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21177492", "ar": "مازن محمد عبدالمنعم مرسي", "en": "mazen mohamed abdelmoniem morsy", "ph": "01130509985", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21178913", "ar": "محمد مصطفي السيد الدميري", "en": "Mohamed Mostafa El Sayed El Demery", "ph": "01030707160", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 60, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "Digital Marketing Specialist"}, {"id": "21180569", "ar": "رناد محمد سلامه سليمان", "en": "RENAD muhammed salama soliman", "ph": "01098088338", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "risk": "Critical", "sv": "fix", "lk": 4, "dn": 2, "nc": 2, "fx": ["الخدمة مش ظاهرة (متوقفة أو محذوفة) — لازم تكون خدمة عامة ونشطة"], "ga": 0, "jp": "AI in Digital Arts"}, {"id": "21181175", "ar": "احمد عادل عمر مصطفي", "en": "Ahmed Adel Omar Mostafa", "ph": "01065101267", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 67, "risk": "Critical", "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "jp": "AI in Digital Arts"}], "groups": {"ONL5_DRT1_S1": {"coach": "Zyad Mamdouh Bstawy", "link": "https://teams.microsoft.com/meet/373837110806902?p=AejDpj7EfYd0i119SO", "track": "Digital Arts", "wa": "https://chat.whatsapp.com/Ez5xSYVFZo3E6eDsBNXVTt", "cph": "01115210313", "sup": "Esraa Hamada", "notes": []}, "ONL5_DRT7_S2": {"coach": "Ziad Moawad", "link": "https://teams.microsoft.com/meet/339540786694366?p=ttDIKO0Ie8MB51ZaVZ", "track": "Digital Arts", "wa": "https://chat.whatsapp.com/HgiFpIxCXNSLvWj5YlnHG2", "cph": "01040748211", "sup": "Esraa Hamada", "notes": [{"w": "Session 5 of 8", "t": "الكوتش مقسمهمش لجروبات واشتغل معاهم كلهم مره واحده\nودا خلا التركيز ع كل طالب لوحدو ضعيف\n ودا أثر ع الطلبه ان اغلبهم مرفعش السيرفس ومحدش فيهم بدأ ف ولا جيج\nاتمني ان المدرب يقتنع ب ان الطلبه المفروض تتقسم عشان يبدأو يرفعو الخدمات و يبدأو ف  تحقيق اول جيج"}, {"w": "Session 6 of 8", "t": "الكوتش التزم ب الوقت المحدد \nالتزم بفتح الكاميرا \nالتزم ب الشرح والمتابعه مع اي طالب دخل ف مجموعته \nالكوتش كان متعاون جدا وساعد الطلبه بشكل كبير"}]}}, "ses": [{"g": "ONL5_DRT1_S1", "t": "2026-11-05T15:00:00.000Z", "m": 180, "title": "Session 3 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-12-03T15:00:00.000Z", "m": 180, "title": "Session 7 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-19T15:00:00.000Z", "m": 180, "title": "Session 5 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-12T15:00:00.000Z", "m": 180, "title": "Session 4 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-25T16:00:00.000Z", "m": 180, "title": "Session 3 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-18T16:00:00.000Z", "m": 180, "title": "Session 2 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-01T17:00:00.000Z", "m": 180, "title": "Session 4 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-08T17:00:00.000Z", "m": 180, "title": "Session 5 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-29T17:00:00.000Z", "m": 180, "title": "Session 8 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-22T17:00:00.000Z", "m": 180, "title": "Session 7 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-15T17:00:00.000Z", "m": 180, "title": "Session 6 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-11T16:00:00.000Z", "m": 180, "title": "Session 1 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-26T15:00:00.000Z", "m": 180, "title": "Session 6 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-12-10T15:00:00.000Z", "m": 180, "title": "Session 8 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-10-22T14:00:00.000Z", "m": 180, "title": "Session 1 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-10-29T14:00:00.000Z", "m": 180, "title": "Session 2 of 8"}], "qa": [{"n": "Sagda Saad Mohamed", "ph": "01284098001"}, {"n": "Dunia Hekal", "ph": "01060224240"}, {"n": "Marwa Hammam", "ph": "01068331408"}, {"n": "Tasneem Mohamed", "ph": "01156273094"}], "sup": [{"n": "Esraa Hamada", "ph": "01063920800"}], "end": "2026-12-10T23:59:00+02:00", "asof": "2026-11-22T14:27:33.336Z"};
+const DATA={"st": [{"id": "21021589", "ar": "سجا سعيد علي امام", "en": "Saja Said Ali Emam", "ph": "01272387376", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 50, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21024109", "ar": "سندس شريف عبدالدايم صيام", "en": "sondos sheref abdalldaim siam", "ph": "01552988482", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 33, "sv": "pend", "lk": 3, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21033239", "ar": "مروة أحمد محمد أبو الفضل", "en": "Marwa Ahmed Muhamed Abu El Fadl", "ph": "01501061290", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 33, "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21042183", "ar": "عمر خالد ابراهيم احمد", "en": "Omar Khalid Ibrahim Ahmed", "ph": "01005346583", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 86, "sv": "done", "lk": 5, "dn": 3, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21043451", "ar": "جايانا اسامة اسحق شاكر", "en": "Jaaiana Osama Isaac Shaker", "ph": "01555317456", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 17, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21082010", "ar": "سما احمد علي احمد", "en": "sama ahmed Ali Ahmed", "ph": "01149662917", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 50, "sv": "fix", "lk": 3, "dn": 1, "nc": 2, "fx": ["الخدمة مش ظاهرة (متوقفة أو محذوفة) — لازم تكون خدمة عامة ونشطة"], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21095386", "ar": "مي بهاء الدين محمود مدكور", "en": "Mai Bahaaeldin Mahmoud Madkour", "ph": "01552299259", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 33, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21121446", "ar": "رودينا محمد حسين احمد", "en": "Rodayna Mohamed Hussin Ahmed", "ph": "01033945552", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 83, "sv": "pend", "lk": 3, "dn": 0, "nc": 0, "fx": [], "ga": 5, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21123051", "ar": "محمد عماد محمد حمادة", "en": "Mohamed Emad Mohamed Hamada", "ph": "01207862066", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 4, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21123066", "ar": "ندى فتحى محمد جودة", "en": "Nada Fathy Mohamed Goda", "ph": "01280604932", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21124443", "ar": "انجي علاء ابراهيم المليجي", "en": "Enjy Alaa Ebrahim Elmiligy", "ph": "01272256974", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 50, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21130803", "ar": "نورهان نشأت سمير مجلع", "en": "Nourhan Nashat Samir Meglaa", "ph": "01552263154", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 100, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21133904", "ar": "ماجدة عماد سيد احمد علم الدين", "en": "Magda Emad sayed ahmed alm eldine", "ph": "01155434881", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "sv": "done", "lk": 5, "dn": 4, "nc": 1, "fx": [], "ga": 0, "gp": 3, "jp": "AI in Digital Arts"}, {"id": "21134379", "ar": "فيفيان مجدى فوزى شبيب", "en": "Vivian Magdy Fawzy Shabeb", "ph": "01221822668", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21145004", "ar": "حنان يحيى ابراهيم احمد", "en": "Hanan Yahia Ibrahim Ahmed", "ph": "01143146238", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21150100", "ar": "أمنية شاكر عباس عبدالحميد", "en": "Omnia Shaker Abass Abdelhamed", "ph": "01050545199", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 86, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 1, "jp": "AI in Digital Arts"}, {"id": "21149937", "ar": "عبدالرحمن جمال إبراهيم عبدالعزيز", "en": "Abdelrahman Gamal Ibrahim Abdelaziz", "ph": "01023521246", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 1, "jp": "Digital Marketing Specialist"}, {"id": "21150026", "ar": "معاذ مجدي درديري حسن عوينه", "en": "Moaz Magdi Dardiri Hassan Owina", "ph": "01032845760", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 4, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21150533", "ar": "ضياء صبحي حسني غراب", "en": "Dyaa Sobhey Hosney Ghorab", "ph": "01030843720", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 4, "jp": "Digital Marketing Specialist"}, {"id": "21150714", "ar": "شهد عادل صلاح حسين", "en": "Shahd Adel Salah Hussien", "ph": "01159672635", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 17, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21150817", "ar": "سلوى سيد شعلان عبد الحليم", "en": "Salwa Sayed Shallan Abdelhalim", "ph": "01108520313", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21151053", "ar": "ملك خيرى احمد حسن", "en": "Malak Khairy Ahmed Hassan", "ph": "01123258794", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 50, "sv": "pend", "lk": 4, "dn": 0, "nc": 0, "fx": [], "ga": 4, "gp": 1, "jp": "Digital Marketing Specialist"}, {"id": "21152082", "ar": "فرح ايمن بدرالدين مرزوق", "en": "Farah Ayman BadrAldin Marzouk", "ph": "01128683518", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21153025", "ar": "سارة صلاح الدين مجاهد ابو مسلم", "en": "Sarah Salah Al Din Mujahid Abo Mosallam", "ph": "01229366548", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21154868", "ar": "مريم محمد عبد الجليل مدين", "en": "Mariam Mohamed Abdelgelil Madian", "ph": "01144964552", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 67, "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": [], "ga": 3, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21154883", "ar": "بسنت طارق السيد بسيوني", "en": "Basant Tarek Alsayed Basiony", "ph": "01553693176", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21155025", "ar": "سلفيا ماجد حليم قلدس", "en": "sylvia maged halim kalds", "ph": "01289986233", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21156383", "ar": "سندس علي زايد محمد", "en": "Sondos Ali Zayed Mohamed", "ph": "01114359503", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 100, "sv": "done", "lk": 4, "dn": 3, "nc": 1, "fx": [], "ga": 3, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21158334", "ar": "كاترين اشرف زخاري يوسف", "en": "catherine ashraf zkhary yousef", "ph": "01272792719", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 29, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21159155", "ar": "سهيل ياسر شعبان محمد", "en": "SOHAIL YASSER shaaban mohamed", "ph": "01033716485", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 2, "jp": "Digital Marketing Specialist"}, {"id": "21161554", "ar": "اسامه ايمن شعبان عطوه", "en": "Osama Ayman Shaban Atwa", "ph": "01030758682", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 3, "jp": "Digital Marketing Specialist"}, {"id": "21162084", "ar": "اسراء احمد عبدالسميع الغوري", "en": "Esraa Ahmed Abdelsamia Elghory", "ph": "01142417759", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21161789", "ar": "حازم محمد فاورق غراب", "en": "Hazem Mohamed Farouk Ghorab", "ph": "01025290664", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21163378", "ar": "معاذ محمدخير فهمي محمد", "en": "Moaaz Mohamed Khair Fahmy Mohamed", "ph": "01034547060", "g": "ONL5_DRT1_S1", "grad": false, "gr": "1/3", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 1, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21164506", "ar": "نرمين عادل عز الدين عبد العزيز البطراوي", "en": "Nermeen Adel ezz eldin abdel aziz elbatrawy", "ph": "01017333649", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 50, "sv": "fix", "lk": 3, "dn": 1, "nc": 2, "fx": ["الخدمة مش ظاهرة (متوقفة أو محذوفة) — لازم تكون خدمة عامة ونشطة"], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21167158", "ar": "هاجر ناجح عبدالمجيد عبدالرحمن", "en": "Hager Nagih Abdelmageed Abdelrahman", "ph": "01115209581", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 43, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21168219", "ar": "منة عبد المنجد عبد الرحمن محمد", "en": "Menna Abd Elmonged Abd Alrahman Mohammed", "ph": "01061098983", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 29, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21168726", "ar": "عبدالرحمن طلال رضا عواره", "en": "Abdelrhman Talal Reda Awara", "ph": "01007997467", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "pend", "lk": 6, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21170391", "ar": "رامى خالد محمود محمد", "en": "Ramy Khaled Mahmoud Mohamed", "ph": "01126868303", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 50, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21170560", "ar": "فاطمه علاءالدين ربيع ابراهيم", "en": "Fatma Alaa Eldin Rabie Ibrahim", "ph": "01098931644", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 50, "sv": "done", "lk": 5, "dn": 4, "nc": 1, "fx": [], "ga": 7, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21172627", "ar": "دعاء ياسر السيد السبقي", "en": "Doaa Yasser Elsayed Elsabaky", "ph": "01092407931", "g": "ONL5_DRT7_S2", "grad": false, "gr": "1/3", "att": 86, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 1, "gp": 2, "jp": "AI in Digital Arts"}, {"id": "21173074", "ar": "فاطمه ابراهيم عبدالعال محمود", "en": "fatma Ebrahim abdel Aal Mahmoud", "ph": "01067003814", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 2, "jp": "AI in Digital Arts"}, {"id": "21173184", "ar": "فادي انسي نان بشاي", "en": "Fady Onsy Nan Beshay", "ph": "01551797986", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21173231", "ar": "جنا أحمد ابراهيم خليل", "en": "Gana Ahmed Ibraheem Khalil", "ph": "01023542110", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 100, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 4, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21173726", "ar": "هنا احمد مصطفي سيد", "en": "Hana Ahmed Mostafa Sayed", "ph": "01020902313", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21175052", "ar": "غدير أحمد عثمان الكفراوي", "en": "Ghadeer Ahmad Othman Elkafrawy", "ph": "01010497419", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21176086", "ar": "دنيا محمد عيد جمعه", "en": "Donia Mohamed Eed Gomaa", "ph": "01151166831", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "done", "lk": 4, "dn": 3, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21176118", "ar": "محمود ابراهيم حامد السيد", "en": "Mahmoud Ebrahim Hamed Elsayed", "ph": "01111023458", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21046928", "ar": "جنى محمد محمد عثمان", "en": "Jana Mohamed Mohamed Uthman", "ph": "01110771972", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21057321", "ar": "خديجة هشام يوسف عبدالرحمن", "en": "Khadiga Hesham Youssef Abdelrahman", "ph": "01129422088", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 33, "sv": "fix", "lk": 3, "dn": 1, "nc": 2, "fx": ["سعر البداية لازم يكون بين 3$ و7$"], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21063497", "ar": "يوسف محمد مرسى بيومى", "en": "Youssef Mohamed Morsy Bayumi", "ph": "01113384641", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 14, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21066412", "ar": "ساره نشأت مكرم فهمى", "en": "Sara Nashat Makram Fahmy", "ph": "01025269562", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21068192", "ar": "عبدالرحمن محمد عبدالرحيم علي", "en": "Abdelrahman Mohamed Abdelrahim Ali", "ph": "01115941651", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 0, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 3, "jp": "Digital Marketing Specialist"}, {"id": "21071718", "ar": "أبواليزيد خالد أبواليزيد عمارة", "en": "Aboelyzeed Khaled Aboelyzeed Omara", "ph": "01554848572", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21090444", "ar": "مي صبحي جمعه الكومي", "en": "mai sobhy Gomaa elkomey", "ph": "01063585699", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 50, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21092290", "ar": "مينا وليم عبدالملاك ساويرس", "en": "Mina William Abdelmalak Sawiris", "ph": "01061107969", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 50, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21098654", "ar": "اروي احمد حلمي عبدالحفيظ", "en": "Arwa Ahmed Helmy Abdel Hafeez", "ph": "01028588009", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 29, "sv": "done", "lk": 3, "dn": 3, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21180964", "ar": "سارة أشرف محمد إسماعيل", "en": "Sara Ashraf Mohamed Ismael", "ph": "01153090011", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "pend", "lk": 6, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21178962", "ar": "ابراهيم احمد ابراهيم الحاوي", "en": "Ibrahim Ahmed Ibrahim Elhawy", "ph": "01038678048", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21179003", "ar": "مها احمد فتحى السيد", "en": "Maha Ahmed Fathy ELSayed", "ph": "01025468991", "g": "ONL5_DRT1_S1", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21179018", "ar": "خالد الوليد اسماعيل شرف الدين", "en": "Khaled Elwalid Ismail Sharafelden", "ph": "01121245360", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 33, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21155436", "ar": "رجاء محمد فتحي ابراهيم", "en": "Ragaa Mohamed Fathy Ibrahim", "ph": "01092500688", "g": "ONL5_DRT7_S2", "grad": false, "gr": "1/3", "att": 100, "sv": "done", "lk": 4, "dn": 3, "nc": 0, "fx": [], "ga": 1, "gp": 1, "jp": "AI in Digital Arts"}, {"id": "21173294", "ar": "شهد وليد عبدالمنعم حسين", "en": "Shahd Walid Abdelmoniem Hussein", "ph": "01093322627", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21149649", "ar": "مرام ايمن حسن امين", "en": "Maram Aiman Hassan Amin", "ph": "01017827162", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 71, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21177289", "ar": "عمر محمد فاروق الامام", "en": "Omar Mohamed Farouk Elemam", "ph": "01208984464", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 0, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21177568", "ar": "محمد أحمد شعبان هاشم", "en": "Mohammed Ahmed Shaaban Hashem", "ph": "01092794535", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21177492", "ar": "مازن محمد عبدالمنعم مرسي", "en": "mazen mohamed abdelmoniem morsy", "ph": "01130509985", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 100, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 3, "jp": "Digital Marketing Specialist"}, {"id": "21177854", "ar": "اية احمد محمد عبدالله", "en": "Aya Ahmed Mohamed Abdallah", "ph": "01154051833", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "done", "lk": 6, "dn": 6, "nc": 0, "fx": [], "ga": 4, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21179006", "ar": "سما ضياء الدين عيد جمعة", "en": "Sama Diaa Eldeen Eid Gomaa", "ph": "01155251834", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 67, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}, {"id": "21178913", "ar": "محمد مصطفي السيد الدميري", "en": "Mohamed Mostafa El Sayed El Demery", "ph": "01030707160", "g": "ONL5_DRT1_S1", "grad": false, "gr": "0/3", "att": 50, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "Digital Marketing Specialist"}, {"id": "21180569", "ar": "رناد محمد سلامه سليمان", "en": "RENAD muhammed salama soliman", "ph": "01098088338", "g": "ONL5_DRT7_S2", "grad": true, "gr": "Graduated", "att": 86, "sv": "fix", "lk": 4, "dn": 2, "nc": 2, "fx": ["الخدمة مش ظاهرة (متوقفة أو محذوفة) — لازم تكون خدمة عامة ونشطة"], "ga": 3, "gp": 2, "jp": "AI in Digital Arts"}, {"id": "21181175", "ar": "احمد عادل عمر مصطفي", "en": "Ahmed Adel Omar Mostafa", "ph": "01065101267", "g": "ONL5_DRT7_S2", "grad": false, "gr": "0/3", "att": 71, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 0, "gp": 0, "jp": "AI in Digital Arts"}, {"id": "21180744", "ar": "مي سعيد محمد عرفه", "en": "May Said Mohamed Arfa", "ph": "01159419292", "g": "GIZ5_DRT2_S2", "grad": true, "gr": "Graduated", "att": 83, "sv": "none", "lk": 0, "dn": 0, "nc": 0, "fx": [], "ga": 3, "gp": 0, "jp": "UI & UX Web Designer"}], "groups": {"GIZ5_DRT2_S2": {"coach": "Ahmed Walid Abd-alaziz", "link": "https://teams.microsoft.com/meet/384073623078649?p=ZVqyLxIQztnX4HpiB9", "track": "Digital Arts", "wa": "https://chat.whatsapp.com/EvepTRk0D7BIg8xh8z0GxZ", "cph": "01003604794", "sup": "Esraa Hamada", "notes": []}, "ONL5_DRT7_S2": {"coach": "Ziad Moawad", "link": "https://teams.microsoft.com/meet/339540786694366?p=ttDIKO0Ie8MB51ZaVZ", "track": "Digital Arts", "wa": "https://chat.whatsapp.com/HgiFpIxCXNSLvWj5YlnHG2", "cph": "01040748211", "sup": "Esraa Hamada", "notes": [{"w": "Session 5 of 8", "t": "الكوتش مقسمهمش لجروبات واشتغل معاهم كلهم مره واحده\nودا خلا التركيز ع كل طالب لوحدو ضعيف\n ودا أثر ع الطلبه ان اغلبهم مرفعش السيرفس ومحدش فيهم بدأ ف ولا جيج\nاتمني ان المدرب يقتنع ب ان الطلبه المفروض تتقسم عشان يبدأو يرفعو الخدمات و يبدأو ف  تحقيق اول جيج"}, {"w": "Session 6 of 8", "t": "الكوتش التزم ب الوقت المحدد \nالتزم بفتح الكاميرا \nالتزم ب الشرح والمتابعه مع اي طالب دخل ف مجموعته \nالكوتش كان متعاون جدا وساعد الطلبه بشكل كبير"}]}, "ONL5_DRT1_S1": {"coach": "Zyad Mamdouh", "link": "https://teams.microsoft.com/meet/373837110806902?p=AejDpj7EfYd0i119SO", "track": "Digital Arts", "wa": "https://chat.whatsapp.com/Ez5xSYVFZo3E6eDsBNXVTt", "cph": "01115210313", "sup": "Esraa Hamada", "notes": []}}, "ses": [{"g": "GIZ5_DRT2_S2", "t": "2026-11-04T17:00:00.000Z", "m": 180, "title": "Session 4 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-10-28T16:00:00.000Z", "m": 180, "title": "Session 3 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-05T15:00:00.000Z", "m": 180, "title": "Session 3 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-12-03T15:00:00.000Z", "m": 180, "title": "Session 7 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-10-21T16:00:00.000Z", "m": 180, "title": "Session 2 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-10-14T16:00:00.000Z", "m": 180, "title": "Session 1 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-19T15:00:00.000Z", "m": 180, "title": "Session 5 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-12T15:00:00.000Z", "m": 180, "title": "Session 4 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-25T16:00:00.000Z", "m": 180, "title": "Session 3 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-18T16:00:00.000Z", "m": 180, "title": "Session 2 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-01T17:00:00.000Z", "m": 180, "title": "Session 4 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-08T17:00:00.000Z", "m": 180, "title": "Session 5 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-22T17:00:00.000Z", "m": 180, "title": "Session 7 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-29T17:00:00.000Z", "m": 180, "title": "Session 8 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-11-15T17:00:00.000Z", "m": 180, "title": "Session 6 of 8"}, {"g": "ONL5_DRT7_S2", "t": "2026-10-11T16:00:00.000Z", "m": 180, "title": "Session 1 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-12-02T17:00:00.000Z", "m": 180, "title": "Session 8 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-11-25T17:00:00.000Z", "m": 180, "title": "Session 7 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-11-18T17:00:00.000Z", "m": 180, "title": "Session 6 of 8"}, {"g": "GIZ5_DRT2_S2", "t": "2026-11-11T17:00:00.000Z", "m": 180, "title": "Session 5 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-12-10T15:00:00.000Z", "m": 180, "title": "Session 8 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-11-26T15:00:00.000Z", "m": 180, "title": "Session 6 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-10-22T14:00:00.000Z", "m": 180, "title": "Session 1 of 8"}, {"g": "ONL5_DRT1_S1", "t": "2026-10-29T14:00:00.000Z", "m": 180, "title": "Session 2 of 8"}], "qa": [{"n": "Sagda Saad Mohamed", "ph": "01284098001"}, {"n": "Dunia Hekal", "ph": "01060224240"}, {"n": "Marwa Hammam", "ph": "01068331408"}, {"n": "Tasneem Mohamed", "ph": "01156273094"}], "sup": [{"n": "Esraa Hamada", "ph": "01063920800"}], "end": "2026-12-10T23:59:00+02:00", "asof": "2026-12-05T10:48:19.653Z"};
 
 /* ---------- storage & language ---------- */
 const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const LANG=store.get('lang','ar'),EN=LANG==='en';
 const T=(a,e)=>EN?e:a;
 document.documentElement.lang=LANG;document.documentElement.dir=EN?'ltr':'rtl';
-const STR={sub:['خطة التخرج · المتابعة · رسايل الطلبة والجروبات والكوتشز — في مكان واحد','Graduation plan · tracking · student, group & coach messages — all in one place'],
+const STR={sub:['جروبات GIZ5_DRT2_S2 و ONL5_DRT7_S2 و ONL5_DRT1_S1 · المتابعة · رسايل الطلبة والجروبات والكوتشز','Groups GIZ5_DRT2_S2, ONL5_DRT7_S2 & ONL5_DRT1_S1 · tracking · student, group & coach messages'],
  tPlan:['🗺️ خطة العمل','🗺️ Action plan'],tDash:['📊 المتابعة','📊 Tracking'],tStu:['💬 رسايل الطلبة','💬 Student messages'],tGrp:['📣 الجروبات','📣 Groups'],tCoa:['🧑‍🏫 الكوتشز','🧑‍🏫 Coaches'],
  daily:['☀️ روتين كل يوم','☀️ Daily routine'],dailyP:['دوس «افتح» جنب أي خطوة يوديك على المكان اللي تعملها منه','Hit “Open” next to any step to jump straight to where you do it'],
- phT:['🗓️ الخطة على ٤ مراحل لحد نهاية المبادرة','🗓️ 4-phase plan until the initiative ends'],phP:['علّم ✓ على كل خطوة تخلصها — بتتحفظ على المتصفح ده','Tick each step you finish — saved in this browser'],
+ phT:['🗓️ خطة آخر أيام المبادرة (٥ ← ١٠ ديسمبر)','🗓️ Final-days plan (5 → 10 Dec)'],phP:['علّم ✓ على كل خطوة تخلصها — بتتحفظ على المتصفح ده','Tick each step you finish — saved in this browser'],
  gT:['🎯 أهداف كل جروب','🎯 Group targets'],insT:['🔎 ملاحظات مهمة من الداتا','🔎 Key insights from the data'],
  funT:['مسار الطلبة للتخرج','Student path to graduation'],funP:['دوس على أي مرحلة تفتح طلبتها','Click a stage to open its students'],focT:['🎯 أولوية النهارده','🎯 Today’s priority'],focP:['الأقرب للتخرج الأول','Closest to graduating first'],openAll:['افتحهم كلهم ←','Open all →'],grps:['الجروبات','Groups'],
- lMsg:['الرسالة','Message'],cSt:['📋 رسالة الحالة','📋 Status message'],cDl:['⏳ تذكير قبل النهاية','⏳ Deadline reminder'],next:['▶ ابعت للي بعده','▶ Send to next'],lGrp:['الجروب','Group'],lStage:['المرحلة','Stage'],
+ lMsg:['الرسالة','Message'],cOut:['🔥 Outlier والبدائل','🔥 Outlier & alternatives'],cSt:['📋 رسالة الحالة','📋 Status message'],cDl:['⏳ تذكير قبل النهاية','⏳ Deadline reminder'],next:['▶ ابعت للي بعده','▶ Send to next'],lGrp:['الجروب','Group'],lStage:['المرحلة','Stage'],
  hide:['اخفي اللي اتبعتلهم','Hide sent'],editMsg:['✏️ عدّل الرسايل','✏️ Edit messages'],csv:['⬇️ صدّر شيت','⬇️ Export sheet'],reset:['↺ صفّر الإرسال','↺ Reset sent'],
  gmT:['📣 رسايل الجروبات','📣 Group messages'],cgT:['🎓 تهنئة الخريجين','🎓 Graduates congrats'],cgP:['رسالة باسم الشركة فيها أسماء كل اللي اتخرجوا + تشجيع للباقي — انسخ وافتح الجروب والصق','A company message listing every graduate + encouragement for the rest — copy, open the group, paste'],gmP:['اختار الرسالة ← عدّل لو حابب ← «انسخ وافتح الجروب» وبعدين الصق','Pick a message → edit if needed → “Copy & open group”, then paste'],editBase:['✏️ عدّل النصوص الأساسية','✏️ Edit base texts'],
  cmT:['🧑‍🏫 رسايل الكوتشز','🧑‍🏫 Coach messages'],cmP:['كل رسالة فيها أرقام جروبه وأسماء الطلبة حسب مرحلتهم','Each message includes the group numbers and student names by stage'],ctT:['📞 أرقام مهمة','📞 Key contacts'],
@@ -330,44 +416,124 @@ $('#q').placeholder=T('دوّر باسم الطالب أو رقمه أو الم�
 $('#lng').textContent=EN?'ع':'EN';$('#lng').title=T('English','عربي');
 $('#nextBtn').title=T('يفتح واتساب لأول طالب لسه مابعتلوش في الفلتر الحالي','Opens WhatsApp for the next unsent student in the current filter');
 
-/* ---------- student message template (Arabic — goes to the students) ---------- */
-const DEF={msg:`مفيش وقت نضيعه.. استغل النهارده واعمل حسابك على Outlier لو لسه معملتوش 🔥
-المشاريع الكبيرة هناك أماكنها بتتملي بسرعة وممكن تقفل في أي لحظة، واللي يسبق يلحق.
-📌 المطلوب منك النهارده (مش هياخد وقت):
-1️⃣ ذاكر ملفات الدرايف والفيديو (حوالي نص ساعة)
-2️⃣ سجّل من لينك الدعوة اللي جوه الدرايف (خطوة أساسية جداً)
-3️⃣ امتحن اختبار العربي المصري (4 أسئلة: 2 مقالي و2 فيديو)
-4️⃣ ابعتلي أول ما تخلص عشان أقولك تسحب Gigs إزاي النهارده قبل ما الأماكن تكمل
-📂 الدرايف: https://drive.google.com/drive/folders/1yylUS0bpTqkoorOwIJONspd2sevSrKq2?usp=sharing
-🎥 الفيديو: https://youtu.be/1AAsYsOjw-M?si=AGzRXQDvknvufWgZ
-🧭 دليل التسجيل خطوة بخطوة (وأي سؤال عن Outlier أو منصة شبهها): https://outlierguide.vercel.app/`};
-const LINKS={outlier:'https://outlier.ai/',guide:'https://outlierguide.vercel.app/'};
-const TPL_LABELS=[['msg',T('📋 رسالة الطلبة','📋 Student message')]];
+/* ---------- student message templates (Arabic — they go to the students) ---------- */
+const DEF={
+/* 🔥 Outlier & alternatives (main contact message) */
+oOpen:`أهلاً يا {name}! 👋
+فاضل {daysLeft} يوم بس على نهاية المبادرة ({endDate}) ⏳
+🎯 معاك {gigs} من ٣ Gigs مقبولة — فاضلك {left} وتتخرج 💪{gpLine}`,
+oOpenGrad:`أهلاً يا {name}! 👋
+ألف مبروك على تخرجك 🎓🎉 — وعشان تكمّل وتفضل تكسب من شغلك بعد المنحة 👇`,
+oAsk:`❓ سؤال سريع: سجّلت على Outlier ولا لسه؟
+ردّ عليا بـ «سجّلت» أو «لسه» 🙏
+
+1️⃣ Outlier — لو لسه مسجّلتش 👇
+📂 الدرايف (فيه لينك الدعوة للتسجيل + ملفات المذاكرة): {drive}
+🎥 فيديو الشرح: {video}
+🧭 دليل التسجيل خطوة بخطوة: {guide}
+سجّل من لينك الدعوة اللي جوه الدرايف، وامتحن اختبار العربي المصري وأنت مركز (4 أسئلة: 2 مقالي و2 فيديو)`,
+oAskYes:`👏 برافو إنك سجّلت على Outlier — كمّل فيه، ولو حابب تزوّد فرصك عندك كمان الاختيارات دي 👇`,
+oAlts:`ولو Outlier مش مناسب ليك، عندك اختيارات تانية الـ Gigs بتاعتها بتتقبل 👇
+
+2️⃣ LinkedIn Service
+لو اتواصلت مع عميل على لينكدإن تقدر تكمّل الشغل كله من خلال Linkedin Service، بالشروط دي:
+• حساب العميل نشط وفيه خبرات ومؤهلات تأكد مصداقية الشغل
+• حسابك كمان هيتراجع (مستواه ونشاطه)
+• الميزانية ووقت التنفيذ مناسبين لحجم المشروع
+• تاخد تقييم من العميل على المنصة
+• سكرين شوت لإثبات الدفع ولازم يكون فيه اسمك واسم العميل
+• إثبات الشغل: سكرين شوت من الشغل أو لينك الشغل اللي اتنفذ
+
+3️⃣ منصة Mindrift  و  4️⃣ منصة Prolific
+هتلاقيهم هنا مع طريقة التسجيل: {platforms}
+
+5️⃣ منصات العمل الحر (نفس اللينك: {platforms})
+لو اتواصلت مع عميل جديد قبل ما تتفقوا على تنفيذ المشروع من خلال المنصة، لازم ترفق المحادثات اللي بينك وبين العميل، بشرط:
+• التواصل يكون بشكل احترافي
+• مدة تنفيذ المهمة مناسبة لطبيعة الشغل
+• المبلغ المدفوع مناسب لحجم الشغل المطلوب`,
+oClose:`ابعتلي اختيارك وأنا معاك خطوة بخطوة لحد ما تخلص 🤝🚀`,
+/* 📋 status message */
+openSt:`أهلاً يا {name}! 👋
+دي متابعة سريعة لوضعك في المنحة وخطوتك الجاية 👇`,
+stGigs:`🎯 الـ Gigs: معاك {gigs} من ٣ — فاضلك {left} وتتخرج{gpLine}`,
+svNone:`📤 الخدمات: لسه مرفعتش لينكات خدماتك على Freelance Yard
+👈 ارفع خدماتك على (خمسات / كافيل / نفذلي) بسعر بداية من 3$ لـ 7$، وابعت اللينكات على الموقع النهارده`,
+svPend:`⏳ الخدمات: رفعت {links} لينك وهما دلوقتي تحت مراجعة الجودة — شغل حلو 👏 وهبلغك أول ما يتراجعوا`,
+svFix:`⚠️ الخدمات: رفعت {links} لينك، اتقبل منهم {done} و{nc} محتاجين تعديل:
+{fix}
+👈 عدّلهم وابعتهم تاني على الموقع النهارده`,
+svDone:`✅ الخدمات: {done} لينك اتقبلوا — برافو عليك 👏 ركّز دلوقتي إنك تقفل الـ Gigs`,
+attLow:`📉 الحضور: نسبتك {att}٪ — محتاجين نرفعها`,
+road:`🚀 وبالتوازي.. سجّل على Outlier النهارده:
+📂 الدرايف (فيه لينك الدعوة): {drive}
+🧭 دليل التسجيل: {guide}`,
+close:`يلا شد حيلك وبالتوفيق! 🚀`,
+/* 🎓 graduates (status message) */
+grad:`ألف مبروك يا {name}! 🎉🎓
+اتخرجت رسمي من المنحة في مسار {profile} ✅
+
+🏆 إنجازك:
+• {ga} Gigs اتنفذوا واتقبلوا
+{svc}
+خطوة كبيرة وتستاهلها عن جدارة — مجهودك والتزامك هما اللي وصلوك لهنا، وده أول طريقك في الشغل الحر 💼
+
+كل التوفيق في اللي جاي 🌟`,
+/* ⏳ deadline reminder */
+dl:`{name}، فاضل {daysLeft} يوم بس على نهاية المبادرة ({endDate}) ⏳
+
+{step}
+
+لو واقف في أي خطوة ردّ عليا هنا وأنا معاك لحد ما تخلص 🤝`,
+dlNone:`👈 خطوتك دلوقتي: اقفل أول Gig — على Outlier أو LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر (كلهم هنا: {platforms}) — وابعتلي أول ما تبدأ.`,
+dlFix:`👈 خطوتك دلوقتي: عدّل الخدمات اللي الجودة رجّعتها وابعتها تاني النهارده:
+{fix}`,
+dlPend:`👈 خدماتك تحت المراجعة ✅ — وفي الوقت ده اشتغل على أول Gig من أي منصة مقبولة: {platforms}`,
+dlDone:`👈 خدماتك اتقبلت ✅ — المطلوب دلوقتي أول Gig: قدّم على الطلبات كل يوم، أو جرّب Outlier / LinkedIn Service / Mindrift / Prolific من هنا: {platforms}`,
+dlG1:`👈 معاك Gig واحد 💪 — فاضلك ٢ بس! ركّز الأيام الجاية وقدّم كل يوم لحد ما تقفلهم.`,
+dlG2:`🔥 فاضلك Gig واحد بس وتتخرج! دي آخر خطوة — خلّصها في أقرب وقت وابعتلي أول ما تتقفل.`};
+const LINKS={outlier:'https://outlier.ai/',guide:'https://outlierguide.vercel.app/',drive:'https://drive.google.com/drive/folders/1yylUS0bpTqkoorOwIJONspd2sevSrKq2?usp=sharing',video:'https://youtu.be/1AAsYsOjw-M?si=AGzRXQDvknvufWgZ',platforms:'https://gigs-platform-phi.vercel.app/'};
+const TPL_LABELS=[
+ ['#',T('🔥 رسالة Outlier والبدائل','🔥 Outlier & alternatives message')],['oOpen',T('البداية — لسه متخرجش ({gpLine} = Gigs تحت المراجعة)','Opening — not graduated')],['oOpenGrad',T('البداية — متخرج','Opening — graduated')],['oAsk',T('سؤال Outlier + الدرايف (لو مش متعلّم إنه سجّل)','Outlier question + drive')],['oAskYes',T('لو متعلّم إنه سجّل على Outlier','If marked as registered on Outlier')],['oAlts',T('البدائل: LinkedIn / Mindrift / Prolific / منصات العمل الحر','Alternatives')],['oClose',T('الختام','Closing')],
+ ['#',T('📋 رسالة الحالة','📋 Status message')],['openSt',T('البداية','Opening')],['stGigs',T('سطر الـ Gigs','Gigs line')],['svNone',T('الخدمات — لسه مرفعش','Services — not uploaded')],['svPend',T('الخدمات — تحت المراجعة','Services — under review')],['svFix',T('الخدمات — محتاجة تعديل','Services — need fixes')],['svDone',T('الخدمات — اتقبلت','Services — accepted')],['attLow',T('الحضور — لو أقل من ٧٠٪','Attendance — if below 70%')],['road',T('سطر Outlier','Outlier line')],['close',T('الختام','Closing')],['grad',T('🎓 تهنئة المتخرجين','🎓 Graduate congrats')],
+ ['#',T('⏳ تذكير قبل النهاية','⏳ Deadline reminder')],['dl',T('الإطار العام — {step} = الخطوة حسب المرحلة','Frame — {step} = step by stage')],['dlNone',T('لسه مرفعش','Not uploaded')],['dlFix',T('خدمات محتاجة تعديل','Need fixes')],['dlPend',T('تحت المراجعة','Under review')],['dlDone',T('خدمات مقبولة','Accepted')],['dlG1',T('معاه Gig واحد','Has 1 gig')],['dlG2',T('فاضله Gig واحد','1 gig left')]];
 
 const GDEF={
-kick:`📣 يا شباب جروب {group} 👋
-فاضل {daysLeft} يوم بس على نهاية المبادرة ({endDate}) — وهدفنا إن كل واحد فينا يتخرج 🎓
+alts:`📣 يا شباب جروب {group} 👋
+فاضل {daysLeft} يوم بس على نهاية المبادرة ({endDate}) ⏳
+✅ اتخرج من الجروب لحد دلوقتي: {grad} من {total} 🎓
 
-🗺️ الخطة باختصار:
-1️⃣ أول يومين: كل واحد يرفع خدماته على (خمسات / كافيل / نفذلي) بسعر بداية من 3$ لـ 7$ ويبعت اللينكات على Freelance Yard
-2️⃣ اللي جاله تعديل من الجودة يعدّله في نفس اليوم
-3️⃣ سجّلوا على Outlier من الدليل ده خطوة بخطوة: {guide}
-4️⃣ من الأسبوع ده كلنا شغالين على أول Gig — والسيشنات هتبقى شغل عملي
-{gradLine}
-📢 السيشن الجاية: {nextSes}
-🔗 {link}
+❓ مين فيكم سجّل على Outlier؟ ردّوا هنا أو ابعتولي خاص بـ «سجّلت» أو «لسه»
+
+1️⃣ Outlier — اللي لسه:
+📂 الدرايف (فيه لينك الدعوة للتسجيل + ملفات المذاكرة): {drive}
+🧭 دليل التسجيل خطوة بخطوة: {guide}
+
+ولو Outlier مش مناسب ليك، فيه اختيارات تانية الـ Gigs بتاعتها بتتقبل 👇
+
+2️⃣ LinkedIn Service
+لو اتواصلت مع عميل على لينكدإن تقدر تكمّل الشغل كله من خلال Linkedin Service، بالشروط دي:
+• حساب العميل نشط وفيه خبرات ومؤهلات تأكد مصداقية الشغل
+• حساب الفريلانسر كمان هيتراجع (مستواه ونشاطه)
+• الميزانية ووقت التنفيذ مناسبين لحجم المشروع
+• تقييم من العميل على المنصة
+• سكرين شوت لإثبات الدفع فيه اسمك واسم العميل
+• إثبات الشغل: سكرين شوت من الشغل أو لينك الشغل اللي اتنفذ
+
+3️⃣ Mindrift  و  4️⃣ Prolific
+هتلاقوهم هنا: {platforms}
+
+5️⃣ منصات العمل الحر (نفس اللينك: {platforms})
+لو اتواصلت مع عميل جديد قبل الاتفاق على تنفيذ المشروع من خلال المنصة، لازم ترفق المحادثات اللي بينك وبين العميل، بشرط:
+• التواصل يكون بشكل احترافي
+• مدة تنفيذ المهمة مناسبة لطبيعة الشغل
+• المبلغ المدفوع مناسب لحجم الشغل المطلوب
 
 أي حد واقف في خطوة يكلمني خاص فوراً 🤝`,
-ses:`📢 تذكير: سيشن جروب {group} {nextSes}
-الحضور إلزامي للكل — وهنشتغل عملي على الخدمات والـ Gigs، فخلّي اللابتوب جاهز وحساباتك مفتوحة 💻
-🔗 {link}`,
 count:`⏳ فاضل {daysLeft} يوم على نهاية المبادرة!
 ✅ اتخرج من الجروب لحد دلوقتي: {grad} من {total}
-🎯 اللي لسه: كل يوم بتأخّره بيقلل فرصتك — قدّم على طلبات النهارده، وأي حد عنده تعديل يخلّصه حالاً.
+🎯 اللي لسه: كل يوم بتأخّره بيقلل فرصتك — اشتغل على Gig النهارده من Outlier أو LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر: {platforms}
 ابعتلي خاص لو محتاج مساعدة في أي خطوة 💪`,
-celeb:`🎉 ألف مبروك لـ {gradNames} — اتخرجوا رسمي من المبادرة 🎓👏
-إثبات إن الموضوع ممكن وفي إيد أي حد فينا.. الدور عليكم يا شباب 💪
-فاضل {daysLeft} يوم — يلا!`,
 congrats:`🎓🎉 ألف مبروك لخريجي جروب {group}!
 
 بكل فخر، فريق Freelance Yard بيهنّي الطلبة اللي خلّصوا الـ Gigs واتخرجوا رسمياً من المبادرة:
@@ -376,67 +542,46 @@ congrats:`🎓🎉 ألف مبروك لخريجي جروب {group}!
 
 إنجاز حقيقي وصلتوله بمجهودكم والتزامكم، وده أول طريقكم في الشغل الحر 💼
 كل التوفيق في اللي جاي 🌟
-
-👏 ولباقي أبطال الجروب:
-زمايلكم أثبتوا إن التخرج ممكن وفي إيد أي حد فيكم 💪
-فاضل {daysLeft} يوم بس على نهاية المبادرة ({endDate}) — ارفعوا خدماتكم، خلّصوا تعديلات الجودة أول بأول، وقدّموا على الطلبات كل يوم.
-الدور الجاي عليكم، ومستنيين نحتفل بيكم قريب 🚀
-
-مع تحيات فريق Freelance Yard 💚`};
-const GLABELS=[['kick',T('🚀 انطلاق الخطة','🚀 Kickoff')],['ses',T('📢 تذكير السيشن','📢 Session reminder')],['count',T('⏳ العد التنازلي','⏳ Countdown')],['congrats',T('🎓 تهنئة الخريجين (من الشركة)','🎓 Graduates congrats (from the company)')]];
+{restLine}
+مع تحيات فريق Freelance Yard 💙`};
+const GLABELS=[['alts',T('🔥 Outlier والبدائل','🔥 Outlier & alternatives')],['count',T('⏳ العد التنازلي','⏳ Countdown')],['congrats',T('🎓 تهنئة الخريجين (من الشركة)','🎓 Graduates congrats (from the company)')]];
 const CDEF={
 brief:`أهلاً كوتش {coach} 👋
 معاك زياد، كوردينيتور جروب {group}.
-المبادرة بتخلص {endDate} — يعني فاضل {daysLeft} يوم، وهدفنا إن أكبر عدد من الطلبة يتخرج.
+المبادرة بتخلص {endDate} — يعني فاضل {daysLeft} يوم.
 
 📊 وضع الجروب دلوقتي:
 • اتخرجوا: {grad} من {total}
 • عندهم Gigs ولسه ماكملوش: {inGigs}
-• خدمات مقبولة ومستنيين أول Gig: {svDone}
+• خدمات مقبولة ومستنيين Gigs: {svDone}
 • خدمات تحت المراجعة: {pend}
 • خدمات محتاجة تعديل: {fix}
 • لسه مرفعوش خدمات: {none}
 
-🎯 محتاج منك في السيشنات الجاية ({sesList}):
-1️⃣ تقسّم الطلبة مجموعات صغيرة حسب مرحلتهم وتتابع كل مجموعة بشكل فردي
-2️⃣ أول ساعة: اللي لسه مرفعوش أو عندهم تعديلات يخلّصوا خدماتهم في السيشن نفسها
-3️⃣ تشتغل مع اللي خدماتهم اتقبلت على إزاي يقفلوا أول Gig
-4️⃣ بعد كل سيشن تبعتلي مين خلّص إيه
+🎯 محتاج منك في الأيام الجاية:
+1️⃣ تشجّع الطلبة اللي لسه يسجّلوا على Outlier، واللي مش مناسب له يشتغل على LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر ({platforms})
+2️⃣ تتابع مع الأقرب للتخرج بشكل فردي
+3️⃣ تبعتلي مين خلّص إيه
 
 🔥 الأقرب للتخرج (أولوية):
 {near}
 
 شكراً جداً على مجهودك 🙏`,
-pre:`أهلاً كوتش {coach} 👋 قبل سيشن {group} ({nextSes}) دي الأسماء حسب المرحلة عشان تقسّمهم:
-
-🔥 قريبين من التخرج:
-{near}
-
-✅ خدمات مقبولة — محتاجين أول Gig:
-{list_done}
-
-⚠️ عندهم تعديلات من الجودة:
-{list_fix}
-
-📤 لسه مرفعوش خدمات:
-{list_none}
-
-ياريت كل مجموعة تخرج من السيشن بخطوة متنفّذة 🙏`,
-post:`أهلاً كوتش {coach} 👋 شكراً على سيشن النهارده 🙏
-ممكن تبعتلي تحديث سريع:
-1️⃣ مين رفع خدمات جديدة؟
+post:`أهلاً كوتش {coach} 👋
+ممكن تحديث سريع عن جروب {group}:
+1️⃣ مين سجّل على Outlier أو بدأ على منصة تانية؟
 2️⃣ مين قفل Gig أو عنده طلب شغال؟
 3️⃣ مين محتاج دعم فردي مني؟
 فاضل {daysLeft} يوم — كل تحديث بيفرق 💪`};
-const CLABELS=[['brief',T('📋 بريف الخطة','📋 Plan brief')],['pre',T('🎯 قبل السيشن','🎯 Before session')],['post',T('✅ بعد السيشن','✅ After session')]];
+const CLABELS=[['brief',T('📋 بريف الوضع','📋 Status brief')],['post',T('✅ طلب تحديث','✅ Ask for update')]];
 
 let TPL=Object.assign({},DEF,store.get('wa-tpl',{}));
 let GT=Object.assign({},GDEF,store.get('gtpl',{}));
 let CT=Object.assign({},CDEF,store.get('ctpl',{}));
 let FU=store.get('fu',{});
 let PLAN=store.get('plan-done',{});
-const SENTK={status:'wa-sent',deadline:'wa-sent-deadline'};
-let CAMP='status';
+const SENTK={outlier:'wa-sent-outlier',status:'wa-sent',deadline:'wa-sent-deadline'};
+let CAMP=store.get('camp2','outlier');if(!SENTK[CAMP])CAMP='outlier';
 let SENT=store.get(SENTK[CAMP],{});
 
 /* ---------- dates (Cairo time) ---------- */
@@ -451,7 +596,7 @@ const hmA=d=>d.toLocaleTimeString('ar-EG',{timeZone:TZ,hour:'numeric',minute:'2-
 const dmU=d=>EN?d.toLocaleDateString('en-GB',{timeZone:TZ,day:'numeric',month:'short'}):dmA(d);
 const hmU=d=>EN?d.toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'}):hmA(d);
 const dayU=i=>EN?DAYS_EN[i]:DAYS_AR[i];
-const END=new Date(DATA.end), START=new Date('2026-11-15T00:00:00+02:00');
+const END=new Date(DATA.end), START=new Date('2026-10-11T00:00:00+02:00');
 const TODAY=dKey(new Date()),TOM=dKey(new Date(Date.now()+864e5));
 const daysLeft=Math.max(0,Math.round((Date.parse(dKey(END))-Date.parse(TODAY))/864e5));
 const endDate=dmA(END);
@@ -466,15 +611,15 @@ const sesTxtU=s=>{const d=new Date(s.t);return EN?`${dKey(d)===TODAY?'Today':DAY
 const sesBeforeEnd=g=>upcoming(g).filter(s=>new Date(s.t)<=END);
 
 /* ---------- student state ---------- */
-const STG={none:{l:['لسه مرفعش خدمات','No services yet'],i:'📤',c:'#8a96a0',r:5},fix:{l:['خدمات محتاجة تعديل','Services need fixes'],i:'⚠️',c:'#d63a3a',r:2},pend:{l:['خدمات تحت المراجعة','Services under review'],i:'⏳',c:'#1c6ed6',r:4},done:{l:['خدمات مقبولة — مستني أول Gig','Services accepted — 1st gig next'],i:'✅',c:'#1faa59',r:3},g1:{l:['معاه Gig واحد','Has 1 gig'],i:'💪',c:'#f08c00',r:1},g2:{l:['فاضله Gig واحد','1 gig left'],i:'🔥',c:'#e8590c',r:0},grad:{l:['اتخرج','Graduated'],i:'🎓',c:'#c48300',r:9}};
+const STG={none:{l:['لسه مرفعش خدمات','No services yet'],i:'📤',c:'#94a3b8',r:5},fix:{l:['خدمات محتاجة تعديل','Services need fixes'],i:'⚠️',c:'#f43f5e',r:2},pend:{l:['خدمات تحت المراجعة','Services under review'],i:'⏳',c:'#3b82f6',r:4},done:{l:['خدمات مقبولة — مستني أول Gig','Services accepted — 1st gig next'],i:'✅',c:'#10b981',r:3},g1:{l:['معاه Gig واحد','Has 1 gig'],i:'💪',c:'#f59e0b',r:1},g2:{l:['فاضله Gig واحد','1 gig left'],i:'🔥',c:'#f97316',r:0},grad:{l:['اتخرج','Graduated'],i:'🎓',c:'#d4a017',r:9}};
 const SL=k=>T(STG[k].l[0],STG[k].l[1]),SLA=k=>STG[k].l[0];
 const ORDER=['none','fix','pend','done','g1','g2','grad'];
 function E(s){const f=FU[s.id]||{};const dg=s.grad?3:(parseInt(s.gr)||0);const g=Math.min(3,Math.max(dg,f.g||0));const grad=s.grad||g>=3;
  let sv=s.sv||'none';if(sv==='none'&&f.sv)sv='pend';
  const stage=grad?'grad':g===2?'g2':g===1?'g1':sv;
- return {g,grad,sv,stage,o:!!f.o,r:f.r||'',n:f.n||'',t:f.t}}
-const isFocus=s=>{const e=E(s);return ['g2','g1','fix','done','pend'].includes(e.stage)||(e.stage==='none'&&s.att>=70)};
-const prio=s=>STG[E(s).stage].r*1000+(100-s.att);
+ return {g,grad,sv,stage,gp:grad?0:(s.gp||0),o:!!f.o,p:f.p||'',r:f.r||'',n:f.n||'',t:f.t}}
+const isFocus=s=>{const e=E(s);return e.gp>0||['g2','g1','fix','done','pend'].includes(e.stage)||(e.stage==='none'&&s.att>=70)};
+const prio=s=>{const e=E(s);return STG[e.stage].r*1000-Math.min(3,e.gp)*300+(100-s.att)};
 const nm3=s=>EN?s.en.split(/\s+/).slice(0,3).join(' '):s.ar.split(/\s+/).slice(0,3).join(' ');
 
 /* ---------- build student message ---------- */
@@ -485,8 +630,18 @@ function fill(t,s){const i=INFO[s.g],e=E(s),link=(DATA.groups[s.g]||{}).link||''
   .replace(/\{gigs\}/g,AR(e.g)).replace(/\{left\}/g,AR(3-e.g)).replace(/\{links\}/g,AR(s.lk||0)).replace(/\{done\}/g,AR(s.dn||0)).replace(/\{nc\}/g,AR(s.nc||0)).replace(/\{fix\}/g,fx).replace(/\{att\}/g,AR(s.att))
   .replace(/\{profile\}/g,s.jp||s.en).replace(/\{ga\}/g,AR(Math.max(s.ga||0,e.g))).replace(/\{svc\}/g,s.dn?`• ${AR(s.dn)} خدمات اتقبلت على منصات العمل الحر\n`:'')
   .replace(/\{daysLeft\}/g,AR(daysLeft)).replace(/\{endDate\}/g,endDate)
-  .replace(/\{outlier\}/g,LINKS.outlier).replace(/\{guide\}/g,LINKS.guide)}
-function msg(s){return fill(TPL.msg,s)}
+  .replace(/\{gp\}/g,AR(e.gp)).replace(/\{gpLine\}/g,e.gp?`\n⏳ ومعاك ${AR(e.gp)} Gig تحت المراجعة — تابع معايا لحد ما يتقبلوا`:'')
+  .replace(/\{outlier\}/g,LINKS.outlier).replace(/\{guide\}/g,LINKS.guide).replace(/\{drive\}/g,LINKS.drive).replace(/\{video\}/g,LINKS.video).replace(/\{platforms\}/g,LINKS.platforms)}
+function msg(s,camp=CAMP){const i=INFO[s.g],e=E(s);
+ if(camp==='outlier'){const parts=[e.grad?TPL.oOpenGrad:TPL.oOpen,e.o?TPL.oAskYes:TPL.oAsk,TPL.oAlts,TPL.oClose];
+  return fill(parts.filter(x=>x&&x.trim()).join('\n\n'),s).replace(/\n{3,}/g,'\n\n')}
+ if(e.grad)return fill(TPL.grad,s).replace(/\n{3,}/g,'\n\n');
+ if(camp==='deadline'){const step={none:TPL.dlNone,fix:TPL.dlFix,pend:TPL.dlPend,done:TPL.dlDone,g1:TPL.dlG1,g2:TPL.dlG2}[e.stage];return fill(TPL.dl.replace(/\{step\}/g,step),s)}
+ const sv={none:TPL.svNone,pend:TPL.svPend,fix:TPL.svFix,done:TPL.svDone}[e.sv];
+ const st=[TPL.openSt,TPL.stGigs,sv];if(s.att<70)st.push(TPL.attLow);
+ const parts=[st.filter(x=>x&&x.trim()).join('\n\n')];if(!e.o)parts.push(TPL.road);
+ parts.push(TPL.close);
+ return fill(parts.filter(x=>x&&x.trim()).join('\n\n'),s)}
 const waNum=p=>{p=String(p).replace(/\D/g,'');if(p.startsWith('0'))p='20'+p.slice(1);else if(p.length===10&&p.startsWith('1'))p='20'+p;return p};
 const waTo=(ph,t)=>`https://wa.me/${waNum(ph)}?text=${encodeURIComponent(t)}`;
 const waLink=s=>waTo(s.ph,msg(s));
@@ -500,12 +655,13 @@ function GS(g){const L=DATA.st.filter(s=>s.g===g),c={};ORDER.forEach(k=>c[k]=0);
   gigsLeft:L.reduce((a,s)=>a+(3-E(s).g),0)}}
 const nameList=(L,max=40)=>L.length?L.slice(0,max).map(s=>`• ${s.ar.split(/\s+/).slice(0,3).join(' ')}`).join('\n')+(L.length>max?`\n• و${AR(L.length-max)} كمان`:''):'• مفيش 👌';
 function gfill(t,g){const G=DATA.groups[g],S=GS(g),by=k=>S.L.filter(s=>E(s).stage===k).sort((a,b)=>b.att-a.att);
- const near=S.L.filter(s=>['g2','g1'].includes(E(s).stage)).sort((a,b)=>prio(a)-prio(b));
- const nearTxt=near.length?near.map(s=>`• ${s.ar.split(/\s+/).slice(0,3).join(' ')} — ${SLA(E(s).stage)}`).join('\n'):nameList(by('done').concat(by('pend')),12);
+ const near=S.L.filter(s=>{const e=E(s);return !e.grad&&(['g2','g1'].includes(e.stage)||e.gp>0)}).sort((a,b)=>prio(a)-prio(b));
+ const nearTxt=near.length?near.map(s=>{const e=E(s);return `• ${s.ar.split(/\s+/).slice(0,3).join(' ')} — ${SLA(e.stage)}${e.gp?` + ${AR(e.gp)} Gig تحت المراجعة`:''}`}).join('\n'):nameList(by('done').concat(by('pend')),12);
  return t.replace(/\{group\}/g,g).replace(/\{coach\}/g,first(G.coach)).replace(/\{daysLeft\}/g,AR(daysLeft)).replace(/\{endDate\}/g,endDate)
   .replace(/\{grad\}/g,AR(S.grad)).replace(/\{total\}/g,AR(S.total)).replace(/\{gradNames\}/g,S.gradNames||'—').replace(/\{gradList\}/g,S.L.filter(s=>E(s).grad).map(s=>`🎓 ${s.ar.trim().replace(/\s+/g,' ')}`).join('\n')||'—').replace(/\{left\}/g,AR(S.total-S.grad))
   .replace(/\{gradLine\}/g,S.grad?`\n🎉 مبروك لـ ${S.gradNames} على التخرج — وانتوا الجايين 💪\n`:'')
-  .replace(/\{nextSes\}/g,S.next).replace(/\{sesList\}/g,S.sesList).replace(/\{link\}/g,G.link).replace(/\{guide\}/g,LINKS.guide)
+  .replace(/\{nextSes\}/g,S.next).replace(/\{sesList\}/g,S.sesList).replace(/\{link\}/g,G.link).replace(/\{guide\}/g,LINKS.guide).replace(/\{drive\}/g,LINKS.drive).replace(/\{platforms\}/g,LINKS.platforms)
+  .replace(/\{restLine\}/g,S.total-S.grad?`\n👏 ولباقي أبطال الجروب:\nزمايلكم أثبتوا إن التخرج ممكن وفي إيد أي حد فيكم 💪\nفاضل ${AR(daysLeft)} يوم بس على نهاية المبادرة (${endDate}) — اشتغلوا على Outlier أو LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر، والدور الجاي عليكم 🚀\n`:'\n🏆 والجروب كله اتخرج — ١٠٠٪ 👏\n')
   .replace(/\{inGigs\}/g,AR(S.c.g1+S.c.g2)).replace(/\{svDone\}/g,AR(S.c.done)).replace(/\{pend\}/g,AR(S.c.pend)).replace(/\{fix\}/g,AR(S.c.fix)).replace(/\{none\}/g,AR(S.c.none))
   .replace(/\{near\}/g,nearTxt).replace(/\{list_done\}/g,nameList(by('done').concat(by('pend')))).replace(/\{list_fix\}/g,nameList(by('fix'))).replace(/\{list_none\}/g,nameList(by('none')))}
 
@@ -514,7 +670,7 @@ const $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)}
 const copy=t=>(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject());
-const GCOL=['#128c7e','#7c5cff','#e0662a','#d6336c','#1c7ed6','#2f9e44'];
+const GCOL=['#6366f1','#ec4899','#06b6d4','#f59e0b','#10b981','#8b5cf6'];
 const gcol=g=>GCOL[GIDS.indexOf(g)%GCOL.length];
 const WA_IC='<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>';
 const goBtn=(go,label)=>{const [t,st,pre]=go.split(':');return `<button class="btn sm go" data-go="${t}" data-stage="${st||''}" data-pre="${pre||''}">${label||T('افتح ←','Open →')}</button>`};
@@ -527,32 +683,21 @@ function header(){const Tn=DATA.st.length,G=DATA.st.filter(s=>E(s).grad).length,
 
 /* ---------- PLAN ---------- */
 const PH=[
- {k:'p1',n:1,c:'#1c6ed6',t:['تشغيل وتنضيف','Kick-off & clean-up'],from:'2026-11-15',to:'2026-11-17',goal:['كل الطلبة رافعين خدمات ومفيش تعديلات متعلّقة','Everyone has services uploaded, no pending fixes'],items:[
-  ['p1a','15','j',['ابعت رسالة «🚀 انطلاق الخطة» على كل الجروبات','Post the “🚀 Kickoff” message in all groups'],'groups'],
-  ['p1b','15','k',['ابعت «📋 بريف الخطة» لكل كوتش — فيه أرقام جروبه وأسماء الأولوية','Send each coach the “📋 Plan brief” — group numbers & priority names'],'coaches::brief'],
-  ['p1c','15–16','p',['ابعت «📋 رسالة الحالة» لكل طالب في الخاص — استخدم زرار ▶ ابعت للي بعده','Send every student the “📋 Status message” — use ▶ Send to next'],'students'],
-  ['p1d','16','p',['كلّم اللي خدماتهم محتاجة تعديل ({fix} طالب) — التعديل يتبعت في نفس اليوم','Contact students whose services need fixes ({fix}) — fix the same day'],'students:fix'],
-  ['p1e','16','q',['تابع مع فريق الجودة على الخدمات اللي تحت المراجعة ({pend} طالب)','Follow up with QA on services under review ({pend} students)'],'coaches'],
-  ['p1f','17','p',['مكالمة لكل اللي لسه مرفعوش خدمات ({none} طالب) — ابدأ بأعلى حضور','Call everyone with no services yet ({none}) — highest attendance first'],'students:none']]},
- {k:'p2',n:2,c:'#1faa59',t:['أول Gig','First gig'],from:'2026-11-18',to:'2026-11-26',goal:['كل طالب سجّل على Outlier وقفل أول Gig','Everyone on Outlier and closed a first gig'],items:[
-  ['p2a',['كل سيشن','each session'],'k',['قبل كل سيشن بساعتين ابعت للكوتش «🎯 قبل السيشن» — الأسماء متقسمة حسب المرحلة','2h before each session send the coach “🎯 Before session” — names grouped by stage'],'coaches::pre'],
-  ['p2b','18','k',['اطلب من كل كوتش يقسّم الطلبة مجموعات حسب المرحلة ويشتغل عملي','Ask every coach to split students by stage and run hands-on work'],'coaches::brief'],
-  ['p2c','18–20','p',['اسأل كل طالب: سجّلت على Outlier؟ وعلّمها في 📝 المتابعة','Ask each student if they registered on Outlier and tick it in 📝 follow-up'],'students'],
-  ['p2d','20','j',['انشر «🎓 تهنئة الخريجين» على الجروب كل ما حد يتخرج — بتحمّس الباقيين','Post a “🎉 congrats” in the group whenever someone graduates'],'groups'],
-  ['p2e','21','p',['مراجعة نص المدة: صدّر الشيت وابعت «⏳ تذكير قبل النهاية» لكل اللي لسه','Mid-point review: export the sheet and send the “⏳ Deadline reminder” to everyone pending'],'students:all:deadline'],
-  ['p2g','23','j',['بلّغ كل الجروبات إن المبادرة اتمدت لحد ١٠ ديسمبر — بس متعتبروهاش وقت زيادة للراحة، فاضل ٣ سيشنات بالكتير','Tell all groups the initiative now ends 10 Dec — not extra rest time, at most 3 sessions left'],'groups'],
-  ['p2f',['يومياً','daily'],'p',['أي طالب مردش يومين ← مكالمة تليفون (علّمه «مردش» في المتابعة)','Any student silent for 2 days → phone call (mark “no reply”)'],'students:noreply']]},
- {k:'p3',n:3,c:'#e8590c',t:['الحسم','Final push'],from:'2026-11-27',to:'2026-12-05',goal:['اللي معاهم Gig يكمّلوا التلاتة، واللي خدماتهم اتقبلت يقفلوا أول Gig','Students with gigs complete all three; accepted-services students close a first gig'],items:[
-  ['p3a',['يومياً','daily'],'j',['رسالة «⏳ العد التنازلي» على الجروبات كل يوم الصبح','“⏳ Countdown” message in the groups every morning'],'groups'],
-  ['p3b',['يومياً','daily'],'p',['متابعة يومية لـ🔥 اللي فاضلهم Gig و💪 اللي معاهم Gig — دول أسرع تخرج','Daily follow-up with 🔥 1-gig-left and 💪 1-gig students — fastest to graduate'],'students:g'],
-  ['p3e',['٣٠ نوفمبر','30 Nov'],'p',['جولة تانية من «⏳ تذكير قبل النهاية» لكل اللي لسه — فاضل ١٠ أيام','Second round of the “⏳ Deadline reminder” to everyone pending — 10 days left'],'students:all:deadline'],
-  ['p3d',['١ ديسمبر','1 Dec'],'q',['ابعت تقرير للمشرفة بالأرقام والطلبة اللي محتاجين تدخّل','Send the supervisor a report with numbers and students needing intervention'],'coaches'],
-  ['p3c',['آخر سيشن','last session'],'k',['اطلب من الكوتش جلسة فردية للأقرب للتخرج في آخر سيشن لجروبه','Ask each coach for 1:1 time with the closest-to-graduate in the group’s last session'],'coaches::pre']]},
- {k:'p4',n:4,c:'#c48300',t:['التقفيل','Wrap-up'],from:'2026-12-06',to:'2026-12-10',goal:['كل Gig متسجّل ومقبول قبل ١٠ ديسمبر','Every gig logged and approved before 10 Dec'],items:[
-  ['p4d',['٦ ديسمبر','6 Dec'],'p',['آخر تذكير لكل اللي لسه: فاضل ٤ أيام — أي Gig أو تعديل يتقفل دلوقتي','Final reminder to everyone pending: 4 days left — close any gig or fix now'],'students:all:deadline'],
-  ['p4a',['٨ ديسمبر','8 Dec'],'p',['اتأكد إن كل Gig متسجّل ومقبول على البورتال — مفيش حاجة تفضل معلّقة','Make sure every gig is logged and approved on the portal'],'students:g'],
-  ['p4b',['١٠ ديسمبر','10 Dec'],'j',['رسالة «🎓 تهنئة الخريجين» على كل الجروبات','“🎉 Celebrate grads” message in all groups'],'groups'],
-  ['p4c',['١٠ ديسمبر','10 Dec'],'q',['صدّر الشيت النهائي واحفظه للتقرير','Export the final sheet for the report'],'csv']]}];
+ {k:'q1',n:1,c:'#6366f1',t:['رسالة Outlier والبدائل','Outlier & alternatives'],from:'2026-12-05',to:'2026-12-06',goal:['كل طالب في الجروبات التلاتة وصلته الرسالة ورد: سجّل على Outlier ولا لا','Every student got the message and answered whether they registered on Outlier'],items:[
+  ['q1a',['٥ ديسمبر','5 Dec'],'j',['انشر «🔥 Outlier والبدائل» على جروبات DRT2 و DRT7 و DRT1','Post “🔥 Outlier & alternatives” in the DRT2, DRT7 and DRT1 groups'],'groups'],
+  ['q1b',['٥ ديسمبر','5 Dec'],'p',['ابعت «🔥 Outlier والبدائل» في الخاص لكل الطلبة — استخدم زرار ▶ ابعت للي بعده','Send “🔥 Outlier & alternatives” privately to every student with ▶ Send to next'],'students:all:outlier'],
+  ['q1c',['٥–٦ ديسمبر','5–6 Dec'],'p',['اللي رد: علّم في 📝 المتابعة «سجّل على Outlier» أو المنصة اللي اختارها (LinkedIn / Mindrift / Prolific / منصات العمل الحر)','Log replies in 📝 follow-up: registered on Outlier or the chosen platform'],'students:noOut'],
+  ['q1d',['٦ ديسمبر','6 Dec'],'k',['ابعت «📋 بريف الوضع» للكوتشز','Send the “📋 Status brief” to the coaches'],'coaches::brief']]},
+ {k:'q2',n:2,c:'#ec4899',t:['حسم DRT7 و DRT1','DRT7 & DRT1 final push'],from:'2026-12-07',to:'2026-12-08',goal:['أكبر عدد من طلبة DRT7 و DRT1 اللي لسه يقفلوا الـ Gigs','Get as many remaining DRT7 & DRT1 students as possible to close their gigs'],items:[
+  ['q2a',['٧ ديسمبر','7 Dec'],'q',['تابع مع الجودة على الـ Gigs اللي تحت المراجعة ({gp} طالب)','Follow up with QA on gigs under review ({gp} students)'],'students:gpend'],
+  ['q2b',['٧ ديسمبر','7 Dec'],'p',['ابعت «⏳ تذكير قبل النهاية» لكل اللي لسه متخرجش','Send the “⏳ Deadline reminder” to everyone not yet graduated'],'students:all:deadline'],
+  ['q2c',['يومياً','daily'],'p',['مكالمة لأي طالب مردش يومين (علّمه «مردش» في المتابعة)','Call any student silent for 2 days (mark “no reply”)'],'students:noreply'],
+  ['q2d',['٨ ديسمبر','8 Dec'],'j',['رسالة «⏳ العد التنازلي» على جروبات DRT7 و DRT1','“⏳ Countdown” message in the DRT7 & DRT1 groups'],'groups']]},
+ {k:'q3',n:3,c:'#06b6d4',t:['التقفيل','Wrap-up'],from:'2026-12-09',to:'2026-12-10',goal:['كل Gig متسجّل ومقبول قبل ١٠ ديسمبر','Every gig logged and approved before 10 Dec'],items:[
+  ['q3a',['٩ ديسمبر','9 Dec'],'p',['اتأكد إن كل Gig متسجّل ومقبول على البورتال','Make sure every gig is logged and approved on the portal'],'students:g'],
+  ['q3b',['١٠ ديسمبر','10 Dec'],'j',['رسالة «🎓 تهنئة الخريجين» على الجروبات التلاتة','“🎓 Graduates congrats” in all three groups'],'groups'],
+  ['q3c',['١٠ ديسمبر','10 Dec'],'q',['ابعت تقرير للمشرفة بالأرقام النهائية','Send the supervisor the final numbers'],'coaches'],
+  ['q3d',['١٠ ديسمبر','10 Dec'],'q',['صدّر الشيت النهائي واحفظه للتقرير','Export the final sheet for the report'],'csv']]}];
 const DAILY=[
  [['افتح «📊 المتابعة» وشوف أولوية النهارده','Open “📊 Tracking” and check today’s priority'],'dash'],
  [['رسالة الصبح على الجروبات (حسب المرحلة)','Morning message in the groups (by phase)'],'groups'],
@@ -563,7 +708,7 @@ const DAILY=[
 const W={j:['w j',['جروب','Group']],k:['w k',['كوتش','Coach']],p:['w p',['خاص','Private']],q:['w q',['جودة/إشراف','QA/Supervisor']]};
 const dLab=x=>Array.isArray(x)?T(x[0],x[1]):(/^\d+$/.test(x)?dmU(new Date(`2026-11-${x}T12:00:00+02:00`)):T(AR(x),x+' Nov'));
 function plan(){const c={};ORDER.forEach(k=>c[k]=0);DATA.st.forEach(s=>c[E(s).stage]++);
- const vars=t=>t.replace('{fix}',N(c.fix)).replace('{pend}',N(c.pend)).replace('{none}',N(c.none));
+ const vars=t=>t.replace('{fix}',N(c.fix)).replace('{pend}',N(c.pend)).replace('{none}',N(c.none)).replace('{gp}',N(DATA.st.filter(s=>E(s).gp).length));
  $('#phases').innerHTML=PH.map(p=>{const st=TODAY>p.to?'past':TODAY>=p.from?'cur':'fut',dn=p.items.filter(x=>PLAN[x[0]]).length;
   return `<div class="ph ${st}"><div class="phh"><div class="num" style="background:${p.c}">${N(p.n)}</div><div><h3>${T('المرحلة','Phase')} ${N(p.n)}: ${T(p.t[0],p.t[1])} ${st==='cur'?`<span class="tag today">${T('إحنا هنا','we are here')}</span>`:''}</h3><p>${dmU(new Date(p.from+'T12:00:00+02:00'))} ${EN?'→':'←'} ${dmU(new Date(p.to+'T12:00:00+02:00'))} · 🎯 ${T(p.goal[0],p.goal[1])}</p></div><div class="st"><b>${N(dn)}/${N(p.items.length)}</b><div class="tag ${dn===p.items.length?'ok':''}">${dn===p.items.length?T('خلصت ✓','done ✓'):T('خطوة','steps')}</div></div></div>
   <div class="phb">${p.items.map(x=>`<div class="it ${PLAN[x[0]]?'dn':''}"><input type="checkbox" data-plan="${x[0]}" ${PLAN[x[0]]?'checked':''}><div class="tx"><span class="${W[x[2]][0]}">${T(W[x[2]][1][0],W[x[2]][1][1])}</span>${vars(T(x[3][0],x[3][1]))}</div><div class="dt">${dLab(x[1])}</div>${x[4]?goBtn(x[4]):''}</div>`).join('')}</div></div>`}).join('');
@@ -571,14 +716,16 @@ function plan(){const c={};ORDER.forEach(k=>c[k]=0);DATA.st.forEach(s=>c[E(s).st
  insights()}
 function insights(){const R={};DATA.st.forEach(s=>(s.fx||[]).forEach(r=>R[r]=(R[r]||0)+1));const top=Object.entries(R).sort((a,b)=>b[1]-a[1])[0];
  const bad=GIDS.filter(g=>waNum(DATA.groups[g].cph).length<12),asof=DATA.asof?new Date(DATA.asof):null;
+ const D2=GS('GIZ5_DRT2_S2'),D7=GS('ONL5_DRT7_S2'),gpN=DATA.st.filter(s=>E(s).gp).length,zero=DATA.st.filter(s=>!E(s).grad&&s.att===0).length,noOut=DATA.st.filter(s=>!E(s).o).length;
  const I=[
-  ['💲',T(`أكتر سبب لرفض الخدمات من الجودة: <b>${esc(top?top[0]:'—')}</b> (${N(top?top[1]:0)} طالب). نبّه عليه في كل رسالة جروب وكل سيشن قبل ما الطلبة يرفعوا.`,`Most common QA rejection reason: <b>starting price must be $3–$7</b> (${top?top[1]:0} students). Repeat it in every group message and session before students upload.`)],
-  ['🚫',T(`طالبة اشتكت في الفيدباك إن عمل اختبار Outlier جوه المحاضرة بيعرّض الحساب للـ Ban، وإنها رافضة المنصات دي. خلّي الاختبار يتعمل لوحده بعد قراية الدليل، واللي رافض Outlier يركّز على خمسات/كافيل/نفذلي.`,`A student said in feedback that taking the Outlier test during the session risks a ban, and she refuses those platforms. Have students take the test alone after reading the guide; those refusing Outlier focus on Khamsat/Kafiil/Nafezly.`)],
-  ['👥',T(`ملاحظتك على <b>ONL5_DRT7_S2</b>: الكوتش مقسمش الطلبة ومحدش بدأ Gig. اطلب التقسيم صراحة في بريف الكوتش.`,`Your note on <b>ONL5_DRT7_S2</b>: the coach didn’t split students and nobody started a gig. Ask for the split explicitly in the coach brief.`)],
-  ['🗣️',T(`الفيدباك بيقول المحاضرات بقت مكررة والطلبة عاوزين شغل عملي وبرومبت جاهز لكتابة الخدمات. اقترح على الكوتشز السيشن تبقى «ورشة» يطلع منها كل طالب بخطوة متنفّذة.`,`Feedback says sessions feel repetitive; students want hands-on work and a ready prompt for writing services. Suggest coaches run sessions as workshops where each student leaves with a completed step.`)],
-  ['⚠️',T(`الطلبة اللي قالوا «الحاجات بتتغير من غير ما نعرف» — ابعت قواعد القبول (السعر 3$–7$، خدمة عامة ونشطة، اسم الحساب زي المنحة، مستقل مش مقبولة) في رسالة واحدة مثبّتة على كل جروب.`,`Students said “rules change without notice” — pin one message in every group with the acceptance rules ($3–$7 price, public & active service, account name as registered, Mostaql not accepted).`)],
-  ...(bad.length?[['📵',T(`رقم الكوتش ${bad.map(g=>esc(DATA.groups[g].coach)).join('، ')} في الداتا ناقص — هات الرقم الصح عشان زرار الواتساب يشتغل.`,`Coach ${bad.map(g=>esc(DATA.groups[g].coach)).join(', ')} has an incomplete phone number in the data — get the right one so the WhatsApp button works.`)]]:[]),
-  ['🗂️',T(`الأرقام هنا من الداتا اللي اتصدّرت${asof?' في '+esc(asof.toLocaleString('ar-EG',{timeZone:TZ,day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})):''}. أي تقدّم جديد سجّله من 📝 المتابعة عشان الخطة والرسايل تتحدث.`,`Numbers come from the data export${asof?' of '+esc(asof.toLocaleString('en-GB',{timeZone:TZ,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})):''}. Log any new progress in 📝 follow-up so the plan and messages stay current.`)]];
+  ['🎓',T(`<b>GIZ5_DRT2_S2</b>: اتخرج ${N(D2.grad)} من ${N(D2.total)} — الجروب ده رسالته الأساسية تهنئة + تشجيع يكمّلوا على Outlier والبدائل عشان يفضلوا يكسبوا.`,`<b>GIZ5_DRT2_S2</b>: ${D2.grad}/${D2.total} graduated — focus on congrats and pushing them to keep earning via Outlier and the alternatives.`)],
+  ['🔥',T(`<b>ONL5_DRT7_S2</b>: اتخرج ${N(D7.grad)} من ${N(D7.total)} بس، وفاضل ${N(D7.gigsLeft)} Gig — ده الجروب اللي محتاج كل التركيز لحد ١٠ ديسمبر.`,`<b>ONL5_DRT7_S2</b>: only ${D7.grad}/${D7.total} graduated, ${D7.gigsLeft} gigs left — this group needs all the focus until 10 Dec.`)],
+  ...(DATA.groups.ONL5_DRT1_S1?(()=>{const D1=GS('ONL5_DRT1_S1');return [['📌',T(`<b>ONL5_DRT1_S1</b>: اتخرج ${N(D1.grad)} من ${N(D1.total)}، وفاضل ${N(D1.gigsLeft)} Gig.`,`<b>ONL5_DRT1_S1</b>: ${D1.grad}/${D1.total} graduated, ${D1.gigsLeft} gigs left.`)]]})():[]),
+  ['⏳',T(`${N(gpN)} طالب عندهم Gigs اترفعت ولسه تحت المراجعة (مش متحسوبة) — تابعها مع الجودة، ممكن تقلب طلبة لخريجين بسرعة.`,`${gpN} students have gigs uploaded but still under review — chase QA, they can turn into graduates quickly.`)],
+  ['❓',T(`${N(noOut)} طالب لسه مش متعلّم إنهم سجّلوا على Outlier — فلتر «❓ مش متعلّم إنه سجّل Outlier» في رسايل الطلبة بيجمعهم.`,`${noOut} students not yet marked as registered on Outlier — use the “❓ Outlier not marked” filter.`)],
+  ['📵',T(`${N(zero)} طالب حضورهم ٠٪ ولسه متخرجوش — دول محتاجين مكالمة مش رسالة.`,`${zero} non-graduates have 0% attendance — they need a call, not a message.`)],
+  ['🚫',T(`طالبة اشتكت قبل كده إن عمل اختبار Outlier جوه المحاضرة بيعرّض الحساب للـ Ban. خلّي الاختبار يتعمل لوحده بعد قراية الدليل، واللي رافض Outlier وجّهه لـ LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر.`,`A student said taking the Outlier test during the session risks a ban. Have students take it alone after the guide; those refusing Outlier go to LinkedIn Service, Mindrift, Prolific or freelance platforms.`)],
+  ['🗂️',T(`الأرقام هنا من الداتا اللي اتصدّرت${asof?' في '+esc(asof.toLocaleString('ar-EG',{timeZone:TZ,day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})):''}. أي تقدّم جديد سجّله من 📝 المتابعة عشان الخطة والرسايل تتحدث.`,`Numbers come from the data export${asof?' of '+esc(asof.toLocaleString('en-GB',{timeZone:TZ,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})):''}. Log new progress in 📝 follow-up so the plan and messages stay current.`)]];
  $('#ins').innerHTML=I.map(x=>`<div class="in"><span class="e">${x[0]}</span><div>${x[1]}</div></div>`).join('')}
 
 /* ---------- DASH ---------- */
@@ -593,29 +740,31 @@ function dash(){const c={};ORDER.forEach(k=>c[k]=0);DATA.st.forEach(s=>c[E(s).st
 
 /* ---------- STUDENTS ---------- */
 let fG='all',fS='all';
-const FILTERS=[['all',['الكل','All']],['focus',['🎯 أولوية','🎯 Priority']],...ORDER.slice().reverse().map(k=>[k,[STG[k].i+' '+STG[k].l[0],STG[k].i+' '+STG[k].l[1]]]),['g',['💪🔥 معاهم Gigs','💪🔥 Have gigs']],['today',['🔴 سيشنهم النهارده','🔴 Session today']],['noreply',['📵 مردش / محتاج مكالمة','📵 No reply / call']],['contacted',['📝 اتكلموا النهارده','📝 Contacted today']],['unsent',['⏳ لسه مابعتلهمش','⏳ Not sent yet']]];
-function pass(s,f=fS,full=true){if(fG!=='all'&&s.g!==fG)return false;const e=E(s),i=INFO[s.g];
+const FILTERS=[['all',['الكل','All']],['focus',['🎯 أولوية','🎯 Priority']],...ORDER.slice().reverse().map(k=>[k,[STG[k].i+' '+STG[k].l[0],STG[k].i+' '+STG[k].l[1]]]),['g',['💪🔥 معاهم Gigs','💪🔥 Have gigs']],['gpend',['⏳ Gigs تحت المراجعة','⏳ Gigs under review']],['noOut',['❓ مش متعلّم إنه سجّل Outlier','❓ Outlier not marked']],['today',['🔴 سيشنهم النهارده','🔴 Session today']],['noreply',['📵 مردش / محتاج مكالمة','📵 No reply / call']],['contacted',['📝 اتكلموا النهارده','📝 Contacted today']],['unsent',['⏳ لسه مابعتلهمش','⏳ Not sent yet']]];
+function pass(s,f=fS,full=true){if(fG!=='all'&&s.g!==fG)return false;const e=E(s),i=INFO[s.g];if(e.grad)return false;
  if(f==='focus'&&(e.grad||!isFocus(s)))return false;if(STG[f]&&e.stage!==f)return false;
- if(f==='g'&&!['g1','g2'].includes(e.stage))return false;
+ if(f==='g'&&!['g1','g2'].includes(e.stage))return false;if(f==='gpend'&&!e.gp)return false;if(f==='noOut'&&e.o)return false;
  if(f==='today'&&!(i&&i.rel==='today'))return false;if(f==='noreply'&&!['no','call'].includes(e.r))return false;
  if(f==='contacted'&&!((SENT[s.id]&&dKey(new Date(SENT[s.id]))===TODAY)||(e.t&&dKey(new Date(e.t))===TODAY)))return false;
  if(f==='unsent'&&SENT[s.id])return false;if(!full)return true;if($('#hideSent').checked&&SENT[s.id])return false;
  const q=$('#q').value.trim().toLowerCase();if(q&&!(s.ar+' '+s.en+' '+s.ph+' '+s.id+' '+e.n).toLowerCase().includes(q))return false;return true}
-function chips(){const cnt=g=>DATA.st.filter(s=>g==='all'||s.g===g).length;
+function chips(){const cnt=g=>DATA.st.filter(s=>(g==='all'||s.g===g)&&!E(s).grad).length;
  $('#gChips').innerHTML=['all',...GIDS].map(g=>{const i=UI[g];return `<button class="chip ${fG===g?'on':''}" data-g="${g}">${g==='all'?T('كل الجروبات','All groups'):g}${g!=='all'&&i?` · ${i.short}`:''} <small>(${N(cnt(g))})</small></button>`}).join('');
  const res=FILTERS.map(f=>[f[0],T(f[1][0],f[1][1]),DATA.st.filter(s=>pass(s,f[0],false)).length]);
  $('#fChips').innerHTML=res.filter(f=>f[2]||f[0]==='all'||f[0]===fS).map(f=>`<button class="chip ${fS===f[0]?'on':''}" data-f="${f[0]}">${f[1]} <small>(${N(f[2])})</small></button>`).join('');
  $$('#gChips [data-g]').forEach(b=>b.onclick=()=>{fG=b.dataset.g;renderStudents()});$$('#fChips [data-f]').forEach(b=>b.onclick=()=>{fS=b.dataset.f;renderStudents()})}
 const RL={ok:[['✅ رد','✅ Replied'],'ok'],no:[['📵 مردش','📵 No reply'],'low'],call:[['📞 محتاج مكالمة','📞 Needs a call'],'or'],ref:[['🙅 رافض Outlier','🙅 Refuses Outlier'],'bl']};
 const RLt=k=>T(RL[k][0][0],RL[k][0][1]);
+const PATH={outlier:['Outlier','Outlier'],linkedin:['LinkedIn Service','LinkedIn Service'],mindrift:['Mindrift','Mindrift'],prolific:['Prolific','Prolific'],free:['منصات العمل الحر','Freelance platforms']};
+const PATHt=k=>PATH[k]?'🧭 '+T(PATH[k][0],PATH[k][1]):'';
 function card(s){const i=UI[s.g],sent=SENT[s.id],e=E(s),st=STG[e.stage];
  return `<div class="stc ${e.grad?'grad':''} ${sent?'sent':''}" style="--sc:${st.c}"><div class="who"><div class="av" style="background:${gcol(s.g)}">${esc((EN?s.en:s.ar).trim()[0]||'?').toUpperCase()}${e.grad?'<i>🎓</i>':sent?'<i>✅</i>':''}</div><div style="min-width:0"><div class="nm">${esc(nm3(s))}</div><div class="ph2">${esc(s.ph)}</div></div>
  <div class="gb"><div class="s">${[0,1,2].map(k=>`<i class="${k<e.g?'f':''}"></i>`).join('')}</div><small>${e.grad?T('متخرج','graduated'):'Gigs '+N(e.g)+'/'+N(3)}</small></div></div>
- <div class="meta"><span class="tag" style="background:color-mix(in srgb,${st.c} 15%,transparent);color:${st.c}">${st.i} ${SL(e.stage)}</span>${!e.grad&&i?`<span class="tag ${i.rel==='today'?'today':''}">⏰ ${i.short} ${i.time}</span>`:''}<span class="tag ${s.att<70?'low':'ok'}">${T('حضور','att.')} ${N(s.att)}${T('٪','%')}</span>${e.o?'<span class="tag bl">Outlier ✓</span>':''}${e.r?`<span class="tag ${RL[e.r][1]}">${RLt(e.r)}</span>`:''}${sent?`<span class="tag ok">✓ ${new Date(sent).toLocaleString(EN?'en-GB':'ar-EG',{timeZone:TZ,weekday:'short',hour:'numeric',minute:'2-digit'})}</span>`:''}</div>
+ <div class="meta"><span class="tag" style="background:color-mix(in srgb,${st.c} 15%,transparent);color:${st.c}">${st.i} ${SL(e.stage)}</span>${!e.grad&&i?`<span class="tag ${i.rel==='today'?'today':''}">⏰ ${i.short} ${i.time}</span>`:''}<span class="tag ${s.att<70?'low':'ok'}">${T('حضور','att.')} ${N(s.att)}${T('٪','%')}</span>${e.gp?`<span class="tag or">⏳ ${N(e.gp)} Gig ${T('تحت المراجعة','under review')}</span>`:''}${e.o?'<span class="tag bl">Outlier ✓</span>':''}${e.p?`<span class="tag g">${PATHt(e.p)}</span>`:''}${e.r?`<span class="tag ${RL[e.r][1]}">${RLt(e.r)}</span>`:''}${sent?`<span class="tag ok">✓ ${new Date(sent).toLocaleString(EN?'en-GB':'ar-EG',{timeZone:TZ,weekday:'short',hour:'numeric',minute:'2-digit'})}</span>`:''}</div>
  ${e.n?`<div class="note">📝 ${esc(e.n)}</div>`:''}
  <div class="acts"><a class="wa" data-wa="${s.id}" href="${waLink(s)}" target="_blank" rel="noopener">${WA_IC}${sent?T('ابعت تاني','Send again'):T('ابعت','Send')}</a><button class="ic" data-pv="${s.id}" title="${T('شوف الرسالة','Preview')}">👁</button><button class="ic" data-fu="${s.id}" title="${T('المتابعة','Follow-up')}">📝</button><a class="ic" href="tel:${esc(s.ph)}" title="${T('اتصل','Call')}">📞</a><button class="ic" data-tg="${s.id}" title="${sent?T('شيل علامة الإرسال','Unmark'):T('علّم إنه اتبعت','Mark as sent')}">${sent?'↺':'✓'}</button></div></div>`}
 function filtered(){return DATA.st.filter(s=>pass(s)).sort((a,b)=>prio(a)-prio(b))}
-function renderStudents(){chips();const L=filtered();
+function renderStudents(){chips();$$('#camp button').forEach(b=>b.classList.toggle('on',b.dataset.c===CAMP));const L=filtered();
  if(!L.length){$('#list').innerHTML=`<div class="empty">${T('مفيش طلبة بالفلتر ده 🤷‍♂️','No students match this filter 🤷‍♂️')}</div>`;return}
  const gs=GIDS.filter(g=>L.some(s=>s.g===g));
  $('#list').innerHTML=gs.map(g=>{const i=UI[g],arr=L.filter(s=>s.g===g);
@@ -628,12 +777,14 @@ let fuId=null,fuTmp={};
 function openFU(id){const s=byId(id),e=E(s);fuId=id;fuTmp=Object.assign({},FU[id]||{});
  $('#fuT').textContent='📝 '+T('متابعة','Follow-up')+' — '+nm3(s);
  const svT={none:T('لسه مرفعش','not uploaded'),pend:T('تحت المراجعة','under review'),fix:T('محتاجة تعديل','needs fixes'),done:T('اتقبلت','accepted')}[s.sv||'none'];
- $('#fuB').innerHTML=`<div class="kv"><span>${T('الجروب','Group')}</span><b dir="ltr" style="text-align:start">${s.g}</b><span>${T('المسار','Profile')}</span><b>${esc(s.jp)}</b><span>${T('الخدمات (من الداتا)','Services (data)')}</span><b>${svT}${s.lk?` · ${N(s.lk)} ${T('لينك','links')}, ${N(s.dn)} ${T('اتقبل','accepted')}`:''}</b>${s.fx&&s.fx.length?`<span>${T('ملاحظات الجودة','QA notes')}</span><b style="font-weight:600" dir="rtl">${s.fx.map(esc).join('<br>')}</b>`:''}<span>${T('الحضور','Attendance')}</span><b>${N(s.att)}${T('٪','%')}</b><span>${T('الموبايل','Phone')}</span><b dir="ltr" style="text-align:start">${esc(s.ph)}</b></div>
+ $('#fuB').innerHTML=`<div class="kv"><span>${T('الجروب','Group')}</span><b dir="ltr" style="text-align:start">${s.g}</b><span>${T('المسار','Profile')}</span><b>${esc(s.jp)}</b><span>${T('الخدمات (من الداتا)','Services (data)')}</span><b>${svT}${s.lk?` · ${N(s.lk)} ${T('لينك','links')}, ${N(s.dn)} ${T('اتقبل','accepted')}`:''}</b>${s.fx&&s.fx.length?`<span>${T('ملاحظات الجودة','QA notes')}</span><b style="font-weight:600" dir="rtl">${s.fx.map(esc).join('<br>')}</b>`:''}${s.gp?`<span>${T('Gigs تحت المراجعة','Gigs under review')}</span><b>${N(s.gp)}</b>`:''}<span>${T('الحضور','Attendance')}</span><b>${N(s.att)}${T('٪','%')}</b><span>${T('الموبايل','Phone')}</span><b dir="ltr" style="text-align:start">${esc(s.ph)}</b></div>
  <label>${T('عدد الـ Gigs المقبولة','Approved gigs')} <small>— ${T('لو اتقفل Gig جديد بعد الداتا','if a new gig closed after the export')}</small></label><div class="seg" id="fuG">${[0,1,2,3].map(n=>`<button data-n="${n}" class="${e.g===n?'on':''}">${N(n)}</button>`).join('')}</div>
  <label>${T('الخطوات','Steps')}</label><div class="row"><label class="tg"><input type="checkbox" id="fuSv" ${fuTmp.sv?'checked':''}> ${T('رفع خدماته (بعد الداتا)','Uploaded services (after export)')}</label><label class="tg"><input type="checkbox" id="fuO" ${fuTmp.o?'checked':''}> ${T('سجّل على Outlier','Registered on Outlier')}</label></div>
+ <label>${T('المنصة اللي اختارها','Chosen platform')} <small>— ${T('من رسالة Outlier والبدائل','from the Outlier & alternatives message')}</small></label><div class="seg" id="fuP">${Object.keys(PATH).map(k=>`<button data-p="${k}" class="${fuTmp.p===k?'on':''}">${T(PATH[k][0],PATH[k][1])}</button>`).join('')}</div>
  <label>${T('آخر تواصل','Last contact')}</label><div class="seg" id="fuR">${Object.keys(RL).map(k=>`<button data-r="${k}" class="${fuTmp.r===k?'on':''}">${RLt(k)}</button>`).join('')}</div>
  <label>${T('ملاحظة','Note')}</label><textarea id="fuN" placeholder="${T('مثلاً: وعد يرفع الخدمات بكره الصبح','e.g. promised to upload services tomorrow morning')}">${esc(fuTmp.n||'')}</textarea>`;
  $$('#fuG button').forEach(b=>b.onclick=()=>{fuTmp.g=+b.dataset.n;$$('#fuG button').forEach(x=>x.classList.toggle('on',x===b))});
+ $$('#fuP button').forEach(b=>b.onclick=()=>{fuTmp.p=fuTmp.p===b.dataset.p?'':b.dataset.p;if(fuTmp.p==='outlier')$('#fuO').checked=true;$$('#fuP button').forEach(x=>x.classList.toggle('on',x.dataset.p===fuTmp.p))});
  $$('#fuR button').forEach(b=>b.onclick=()=>{fuTmp.r=fuTmp.r===b.dataset.r?'':b.dataset.r;$$('#fuR button').forEach(x=>x.classList.toggle('on',x.dataset.r===fuTmp.r))});
  $('#fuM').classList.add('on')}
 $('#fuSave').onclick=()=>{fuTmp.sv=$('#fuSv').checked;fuTmp.o=$('#fuO').checked;fuTmp.n=$('#fuN').value.trim();fuTmp.t=Date.now();FU[fuId]=fuTmp;store.set('fu',FU);$('#fuM').classList.remove('on');renderAll();toast(T('اتحفظت ✓','Saved ✓'))};
@@ -641,7 +792,7 @@ $('#fuClr').onclick=()=>{delete FU[fuId];store.set('fu',FU);$('#fuM').classList.
 
 /* ---------- GROUPS & COACHES ---------- */
 const gSel={},cSel={},gTxt={},cTxt={};
-function renderGroups(){$('#gmsgs').innerHTML=GIDS.map(g=>{const G=DATA.groups[g],S=GS(g),k=gSel[g]||'kick',t=gTxt[g+k]??gfill(GT[k],g);
+function renderGroups(){$('#gmsgs').innerHTML=GIDS.map(g=>{const G=DATA.groups[g],S=GS(g),k=gSel[g]||'alts',t=gTxt[g+k]??gfill(GT[k],g);
  return `<div class="cc"><div class="cch"><span class="av" style="background:${gcol(g)};width:40px;height:40px;font-size:13px">${N(S.grad)}/${N(S.total)}</span><div><h3 dir="ltr" style="text-align:start">${g}</h3><p>${esc(G.track)} · ${T('السيشن الجاية','next session')}: ${esc(S.nextU)}</p></div></div>
  <div class="ccb"><div class="row">${GLABELS.filter(l=>l[0]!=='congrats').map(l=>`<button class="chip ${k===l[0]?'on':''}" data-gs="${g}" data-k="${l[0]}">${l[1]}</button>`).join('')}</div><textarea data-gt="${g}" dir="rtl">${esc(t)}</textarea></div>
  <div class="ccf"><button class="btn pri" data-gcopy="${g}">${T('📋 انسخ وافتح الجروب','📋 Copy & open group')}</button><button class="btn" data-gc="${g}">${T('📋 انسخ بس','📋 Copy only')}</button><button class="btn sm" data-greset="${g}" title="${T('رجّع النص','Reset text')}">↺</button></div></div>`}).join('')}
@@ -672,9 +823,9 @@ $('#tplSave').onclick=()=>{const obj=ED==='s'?TPL:ED==='g'?GT:CT;$$('#tplF [data
 $('#tplReset').onclick=()=>{if(ED==='s'){TPL=Object.assign({},DEF);store.set('wa-tpl',{})}else if(ED==='g'){GT=Object.assign({},GDEF);store.set('gtpl',{})}else{CT=Object.assign({},CDEF);store.set('ctpl',{})}openEditor(ED);renderAll();toast(T('رجعت للأصل','Restored'))};
 
 /* ---------- CSV ---------- */
-function exportCSV(){const H=['ID','Name (AR)','Name (EN)','Phone','Group','Stage','Gigs','Services','Links uploaded','Links accepted','QA notes','Attendance','Outlier','Last contact','Note','Sent (status)','Sent (deadline)'];
- const S1=store.get('wa-sent',{}),S2=store.get('wa-sent-deadline',{}),q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
- const rows=DATA.st.slice().sort((a,b)=>a.g<b.g?-1:a.g>b.g?1:prio(a)-prio(b)).map(s=>{const e=E(s);return [s.id,s.ar,s.en,s.ph,s.g,SL(e.stage),e.g+'/3',s.sv,s.lk,s.dn,(s.fx||[]).join(' | '),s.att+'%',e.o?'✓':'',e.r?RLt(e.r):'',e.n,S1[s.id]?'✓':'',S2[s.id]?'✓':''].map(q).join(',')});
+function exportCSV(){const H=['ID','Name (AR)','Name (EN)','Phone','Group','Stage','Gigs','Services','Links uploaded','Links accepted','QA notes','Attendance','Gigs under review','Outlier','Chosen platform','Last contact','Note','Sent (Outlier msg)','Sent (status)','Sent (deadline)'];
+ const S0=store.get('wa-sent-outlier',{}),S1=store.get('wa-sent',{}),S2=store.get('wa-sent-deadline',{}),q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
+ const rows=DATA.st.slice().sort((a,b)=>a.g<b.g?-1:a.g>b.g?1:prio(a)-prio(b)).map(s=>{const e=E(s);return [s.id,s.ar,s.en,s.ph,s.g,SL(e.stage),e.g+'/3',s.sv,s.lk,s.dn,(s.fx||[]).join(' | '),s.att+'%',e.gp||'',e.o?'✓':'',e.p?T(PATH[e.p][0],PATH[e.p][1]):'',e.r?RLt(e.r):'',e.n,S0[s.id]?'✓':'',S1[s.id]?'✓':'',S2[s.id]?'✓':''].map(q).join(',')});
  const b=new Blob(['﻿'+[H.map(q).join(','),...rows].join('\n')],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`gigs-plan-${TODAY}.csv`;a.click()}
 
 /* ---------- tabs & events ---------- */
@@ -683,7 +834,7 @@ function setTab(t,scroll=true){TAB=t;store.set('tab',t);$$('.tab').forEach(b=>b.
 function renderAll(){header();plan();dash();renderStudents();renderCongrats();renderGroups();renderCoaches()}
 function go(el){const t=el.dataset.go,st=el.dataset.stage||'',pre=el.dataset.pre||'';
  if(t==='csv'){exportCSV();return}
- if(t==='students'){fS=st||'all';fG=el.dataset.g||'all';renderStudents()}
+ if(t==='students'){fS=st||'all';fG=el.dataset.g||'all';if(pre&&pre!==CAMP){CAMP=pre;store.set('camp2',CAMP);SENT=store.get(SENTK[CAMP],{});header()}renderStudents()}
  if(t==='coaches'&&pre){GIDS.forEach(g=>cSel[g]=pre);renderCoaches()}
  setTab(t)}
 document.addEventListener('click',e=>{const Tg=e.target;
@@ -699,18 +850,19 @@ document.addEventListener('click',e=>{const Tg=e.target;
  const gc=Tg.closest('[data-gcopy],[data-gc]');if(gc){const g=gc.dataset.gcopy||gc.dataset.gc,t=$(`[data-gt="${g}"]`).value;copy(t).then(()=>toast(T('اتنسخت ✓ — الصقها في الجروب','Copied ✓ — paste it in the group')),()=>toast(T('انسخها يدوي','Copy it manually')));if(gc.dataset.gcopy)window.open(DATA.groups[g].wa,'_blank');return}
  const cg=Tg.closest('[data-cgcopy],[data-cgc]');if(cg){const g=cg.dataset.cgcopy||cg.dataset.cgc,t=$(`[data-cgt="${g}"]`).value;copy(t).then(()=>toast(T('اتنسخت ✓ — الصقها في الجروب','Copied ✓ — paste it in the group')),()=>toast(T('انسخها يدوي','Copy it manually')));if(cg.dataset.cgcopy)window.open(DATA.groups[g].wa,'_blank');return}
  const cgr=Tg.closest('[data-cgreset]');if(cgr){delete cgTxt[cgr.dataset.cgreset];renderCongrats();return}
- const gr=Tg.closest('[data-greset]');if(gr){const g=gr.dataset.greset;delete gTxt[g+(gSel[g]||'kick')];renderGroups();return}
+ const gr=Tg.closest('[data-greset]');if(gr){const g=gr.dataset.greset;delete gTxt[g+(gSel[g]||'alts')];renderGroups();return}
  const cr=Tg.closest('[data-creset]');if(cr){const g=cr.dataset.creset;delete cTxt[g+(cSel[g]||'brief')];renderCoaches();return}
  const csd=Tg.closest('[data-csend]');if(csd){const g=csd.dataset.csend;window.open(waTo(DATA.groups[g].cph,$(`[data-ct="${g}"]`).value),'_blank');return}
  const cc=Tg.closest('[data-cc]');if(cc){copy($(`[data-ct="${cc.dataset.cc}"]`).value).then(()=>toast(T('اتنسخت ✓','Copied ✓')),()=>toast(T('انسخها يدوي','Copy it manually')));return}
  if(Tg.closest('[data-close]')||Tg.classList.contains('md'))$$('.md').forEach(m=>m.classList.remove('on'))});
 document.addEventListener('input',e=>{const t=e.target;
  if(t.dataset.cgt){cgTxt[t.dataset.cgt]=t.value}
- if(t.dataset.gt){const g=t.dataset.gt;gTxt[g+(gSel[g]||'kick')]=t.value}
+ if(t.dataset.gt){const g=t.dataset.gt;gTxt[g+(gSel[g]||'alts')]=t.value}
  if(t.dataset.ct){const g=t.dataset.ct;cTxt[g+(cSel[g]||'brief')]=t.value}});
 document.addEventListener('change',e=>{const t=e.target;
  if(t.dataset.plan){PLAN[t.dataset.plan]=t.checked;store.set('plan-done',PLAN);plan()}
  if(t.dataset.daily){const k='daily-'+TODAY,D=store.get(k,{});D[t.dataset.daily]=t.checked;store.set(k,D);plan()}});
+$$('#camp button').forEach(b=>b.onclick=()=>{CAMP=b.dataset.c;store.set('camp2',CAMP);SENT=store.get(SENTK[CAMP],{});renderAll()});
 $('#nextBtn').onclick=()=>{const s=filtered().find(x=>!SENT[x.id]);if(!s){toast(T('خلصت كل اللي في الفلتر ده 🎉','Everyone in this filter is done 🎉'));return}window.open(waLink(s),'_blank');mark(s.id,true);renderAll();toast(T('اتفتح: ','Opened: ')+nm3(s))};
 $('#pvWa').onclick=()=>{const id=$('#pvWa').dataset.id;setTimeout(()=>{mark(id,true);renderAll()},300)};
 $('#pvCp').onclick=()=>copy($('#pvB').textContent).then(()=>toast(T('اتنسخت ✓','Copied ✓')),()=>toast(T('انسخها يدوي','Copy it manually')));
