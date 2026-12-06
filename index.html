@@ -272,28 +272,10 @@ label.tg input{accent-color:var(--ok)}
 </div>
 
   <nav class="tabs" id="tabs">
-    <button class="tab" data-tab="plan" data-t="tPlan"></button>
-    <button class="tab" data-tab="dash" data-t="tDash"></button>
     <button class="tab" data-tab="students" data-t="tStu"></button>
     <button class="tab" data-tab="groups" data-t="tGrp"></button>
     <button class="tab" data-tab="coaches" data-t="tCoa"></button>
   </nav>
-
-  <section class="view" id="v-plan">
-    <div class="sec"><div class="sh"><h2 data-t="phT"></h2><p data-t="phP"></p></div><div class="phases" id="phases"></div></div>
-    <div class="sec grid2">
-      <div class="box"><div class="sh"><h2 data-t="gT"></h2></div><div class="tw" id="gtable"></div></div>
-      <div class="box"><div class="sh"><h2 data-t="insT"></h2></div><div class="ins" id="ins"></div></div>
-    </div>
-  </section>
-
-  <section class="view" id="v-dash">
-    <div class="sec grid2">
-      <div class="box"><div class="sh"><h2 data-t="funT"></h2><p data-t="funP"></p></div><div class="fun" id="fun"></div></div>
-      <div class="box"><div class="sh"><h2 data-t="focT"></h2><p data-t="focP"></p><button class="btn sm sp" data-go="students" data-stage="focus" data-t="openAll"></button></div><div id="focus" class="ins"></div></div>
-    </div>
-    <div class="sec"><div class="sh"><h2 data-t="grps"></h2></div><div class="grid3" id="gcards"></div></div>
-  </section>
 
   <section class="view" id="v-students">
     <div class="panel">
@@ -528,7 +510,6 @@ let TPL=Object.assign({},DEF,store.get('wa-tpl',{}));
 let GT=Object.assign({},GDEF,store.get('gtpl',{}));
 let CT=Object.assign({},CDEF,store.get('ctpl',{}));
 let FU=store.get('fu',{});
-let PLAN=store.get('plan-done',{});
 const SENTK={outlier:'wa-sent-outlier',status:'wa-sent',deadline:'wa-sent-deadline'};
 let CAMP=store.get('camp2','outlier');if(!SENTK[CAMP])CAMP='outlier';
 let SENT=store.get(SENTK[CAMP],{});
@@ -639,63 +620,6 @@ function header(){const L=DATA.st,Tn=L.length,G=L.filter(s=>E(s).grad).length,gl
  const a=new Date(DATA.asof);$('#asof').textContent=T('داتا ','data ')+(EN?a.toLocaleString('en-GB',{timeZone:TZ,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):a.toLocaleString('ar-EG',{timeZone:TZ,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}));
 }
 
-/* ---------- PLAN ---------- */
-const PH=[
- {k:'q1',n:1,c:'#7c3aed',t:['رسالة Outlier والبدائل','Outlier & alternatives'],from:'2026-12-05',to:'2026-12-06',goal:['كل طالب في الجروبين وصلته الرسالة ورد: سجّل على Outlier ولا لا','Every student got the message and answered whether they registered on Outlier'],items:[
-  ['q1a',['٥ ديسمبر','5 Dec'],'j',['انشر «🔥 Outlier والبدائل» على جروبات DRT7 و DRT1','Post “🔥 Outlier & alternatives” in the DRT7 and DRT1 groups'],'groups'],
-  ['q1b',['٥ ديسمبر','5 Dec'],'p',['ابعت «🔥 Outlier والبدائل» في الخاص لكل الطلبة — استخدم زرار ▶ ابعت للي بعده','Send “🔥 Outlier & alternatives” privately to every student with ▶ Send to next'],'students:all:outlier'],
-  ['q1c',['٥–٦ ديسمبر','5–6 Dec'],'p',['اللي رد: علّم في 📝 المتابعة «سجّل على Outlier» أو المنصة اللي اختارها (LinkedIn / Mindrift / Prolific / منصات العمل الحر)','Log replies in 📝 follow-up: registered on Outlier or the chosen platform'],'students:noOut'],
-  ['q1d',['٦ ديسمبر','6 Dec'],'k',['ابعت «📋 بريف الوضع» للكوتشز','Send the “📋 Status brief” to the coaches'],'coaches::brief']]},
- {k:'q2',n:2,c:'#f43f5e',t:['حسم DRT7 و DRT1','DRT7 & DRT1 final push'],from:'2026-12-07',to:'2026-12-08',goal:['أكبر عدد من طلبة DRT7 و DRT1 اللي لسه يقفلوا الـ Gigs','Get as many remaining DRT7 & DRT1 students as possible to close their gigs'],items:[
-  ['q2a',['٧ ديسمبر','7 Dec'],'q',['تابع مع الجودة على الـ Gigs اللي تحت المراجعة ({gp} طالب)','Follow up with QA on gigs under review ({gp} students)'],'students:gpend'],
-  ['q2b',['٧ ديسمبر','7 Dec'],'p',['ابعت «⏳ تذكير قبل النهاية» لكل اللي لسه متخرجش','Send the “⏳ Deadline reminder” to everyone not yet graduated'],'students:all:deadline'],
-  ['q2c',['يومياً','daily'],'p',['مكالمة لأي طالب مردش يومين (علّمه «مردش» في المتابعة)','Call any student silent for 2 days (mark “no reply”)'],'students:noreply'],
-  ['q2d',['٨ ديسمبر','8 Dec'],'j',['رسالة «⏳ العد التنازلي» على جروبات DRT7 و DRT1','“⏳ Countdown” message in the DRT7 & DRT1 groups'],'groups']]},
- {k:'q3',n:3,c:'#0891b2',t:['التقفيل','Wrap-up'],from:'2026-12-09',to:'2026-12-10',goal:['كل Gig متسجّل ومقبول قبل ١٠ ديسمبر','Every gig logged and approved before 10 Dec'],items:[
-  ['q3a',['٩ ديسمبر','9 Dec'],'p',['اتأكد إن كل Gig متسجّل ومقبول على البورتال','Make sure every gig is logged and approved on the portal'],'students:g'],
-  ['q3b',['١٠ ديسمبر','10 Dec'],'j',['رسالة «🎓 تهنئة الخريجين» على الجروبين','“🎓 Graduates congrats” in both groups'],'groups'],
-  ['q3c',['١٠ ديسمبر','10 Dec'],'q',['ابعت تقرير للمشرفة بالأرقام النهائية','Send the supervisor the final numbers'],'coaches'],
-  ['q3d',['١٠ ديسمبر','10 Dec'],'q',['صدّر الشيت النهائي واحفظه للتقرير','Export the final sheet for the report'],'csv']]}];
-const DAILY=[
- [['افتح «📊 المتابعة» وشوف أولوية النهارده','Open “📊 Tracking” and check today’s priority'],'dash'],
- [['رسالة الصبح على الجروبات (حسب المرحلة)','Morning message in the groups (by phase)'],'groups'],
- [['خلّص قايمة 🎯 الأولوية في الخاص بزرار ▶ ابعت للي بعده','Clear the 🎯 priority list in private chats with ▶ Send to next'],'students:focus'],
- [['اتصل باللي مردوش امبارح','Call whoever didn’t reply yesterday'],'students:noreply'],
- [['لو فيه سيشن: «🎯 قبل السيشن» للكوتش + تابع الحضور','Session day: send the coach “🎯 Before session” + track attendance'],'coaches::pre'],
- [['آخر اليوم: حدّث 📝 متابعة كل طالب كلمته (Gigs / Outlier / رد)','End of day: update 📝 follow-up for everyone you contacted'],'students:contacted']];
-const W={j:['w j',['جروب','Group']],k:['w k',['كوتش','Coach']],p:['w p',['خاص','Private']],q:['w q',['جودة/إشراف','QA/Supervisor']]};
-const dLab=x=>Array.isArray(x)?T(x[0],x[1]):(/^\d+$/.test(x)?dmU(new Date(`2026-11-${x}T12:00:00+02:00`)):T(AR(x),x+' Nov'));
-function plan(){const c={};ORDER.forEach(k=>c[k]=0);DATA.st.forEach(s=>c[E(s).stage]++);
- const vars=t=>t.replace('{fix}',N(c.fix)).replace('{pend}',N(c.pend)).replace('{none}',N(c.none)).replace('{gp}',N(DATA.st.filter(s=>E(s).gp).length));
- $('#phases').innerHTML=PH.map(p=>{const st=TODAY>p.to?'past':TODAY>=p.from?'cur':'fut',dn=p.items.filter(x=>PLAN[x[0]]).length;
-  return `<div class="ph ${st}"><div class="phh"><div class="num" style="background:${p.c}">${N(p.n)}</div><div><h3>${T('المرحلة','Phase')} ${N(p.n)}: ${T(p.t[0],p.t[1])} ${st==='cur'?`<span class="tag today">${T('إحنا هنا','we are here')}</span>`:''}</h3><p>${dmU(new Date(p.from+'T12:00:00+02:00'))} ${EN?'→':'←'} ${dmU(new Date(p.to+'T12:00:00+02:00'))} · 🎯 ${T(p.goal[0],p.goal[1])}</p></div><div class="st"><b>${N(dn)}/${N(p.items.length)}</b><div class="tag ${dn===p.items.length?'ok':''}">${dn===p.items.length?T('خلصت ✓','done ✓'):T('خطوة','steps')}</div></div></div>
-  <div class="phb">${p.items.map(x=>`<div class="it ${PLAN[x[0]]?'dn':''}"><input type="checkbox" data-plan="${x[0]}" ${PLAN[x[0]]?'checked':''}><div class="tx"><span class="${W[x[2]][0]}">${T(W[x[2]][1][0],W[x[2]][1][1])}</span>${vars(T(x[3][0],x[3][1]))}</div><div class="dt">${dLab(x[1])}</div>${x[4]?goBtn(x[4]):''}</div>`).join('')}</div></div>`}).join('');
- $('#gtable').innerHTML=`<table><tr><th>${T('الجروب','Group')}</th><th>${T('الكوتش','Coach')}</th><th>${T('اتخرج','Grads')}</th><th>${T('Gigs فاضلة','Gigs left')}</th><th>${T('المراحل','Stages')}</th><th>${T('سيشنات لحد النهاية','Sessions until end')}</th></tr>${GIDS.map(g=>{const S=GS(g);return `<tr><td><span class="g">${g}</span></td><td>${esc(DATA.groups[g].coach.split(' ').slice(0,2).join(' '))}</td><td><b>${N(S.grad)}</b>/${N(S.total)}</td><td><b style="color:var(--org)">${N(S.gigsLeft)}</b></td><td><div class="stk" style="margin:4px 0;width:120px">${ORDER.map(k=>`<i style="width:${S.c[k]/S.total*100}%;background:${STG[k].c}" title="${SL(k)}: ${S.c[k]}"></i>`).join('')}</div></td><td style="font-size:12px">${esc(S.sesListU)}</td></tr>`}).join('')}</table>`;
- insights()}
-function insights(){const R={};DATA.st.forEach(s=>(s.fx||[]).forEach(r=>R[r]=(R[r]||0)+1));const top=Object.entries(R).sort((a,b)=>b[1]-a[1])[0];
- const bad=GIDS.filter(g=>waNum(DATA.groups[g].cph).length<12),asof=DATA.asof?new Date(DATA.asof):null;
- const D7=GS('ONL5_DRT7_S2'),gpN=DATA.st.filter(s=>E(s).gp).length,zero=DATA.st.filter(s=>!E(s).grad&&s.att===0).length,noOut=DATA.st.filter(s=>!E(s).o).length;
- const NG=DATA.st.filter(s=>s.ng);const I=[
-  ['🔥',T(`<b>ONL5_DRT7_S2</b>: اتخرج ${N(D7.grad)} من ${N(D7.total)} بس، وفاضل ${N(D7.gigsLeft)} Gig — ده الجروب اللي محتاج كل التركيز لحد ١٠ ديسمبر.`,`<b>ONL5_DRT7_S2</b>: only ${D7.grad}/${D7.total} graduated, ${D7.gigsLeft} gigs left — this group needs all the focus until 10 Dec.`)],
-  ...(DATA.groups.ONL5_DRT1_S1?(()=>{const D1=GS('ONL5_DRT1_S1');return [['📌',T(`<b>ONL5_DRT1_S1</b>: اتخرج ${N(D1.grad)} من ${N(D1.total)}، وفاضل ${N(D1.gigsLeft)} Gig.`,`<b>ONL5_DRT1_S1</b>: ${D1.grad}/${D1.total} graduated, ${D1.gigsLeft} gigs left.`)]]})():[]),
-  ...(NG.length?[['🆕',T(`<b>اتخرجوا من آخر تحديث:</b> ${NG.map(s=>esc(nm3(s))).join('، ')} — ابعتلهم تهنئة 🎉`,`<b>Newly graduated since last update:</b> ${NG.map(s=>esc(nm3(s))).join(', ')} — send them congrats 🎉`)]]:[]),
-  ['⏳',T(`${N(gpN)} طالب عندهم Gigs اترفعت ولسه تحت المراجعة (مش متحسوبة) — تابعها مع الجودة، ممكن تقلب طلبة لخريجين بسرعة.`,`${gpN} students have gigs uploaded but still under review — chase QA, they can turn into graduates quickly.`)],
-  ['❓',T(`${N(noOut)} طالب لسه مش متعلّم إنهم سجّلوا على Outlier — فلتر «❓ مش متعلّم إنه سجّل Outlier» في رسايل الطلبة بيجمعهم.`,`${noOut} students not yet marked as registered on Outlier — use the “❓ Outlier not marked” filter.`)],
-  ['📵',T(`${N(zero)} طالب حضورهم ٠٪ ولسه متخرجوش — دول محتاجين مكالمة مش رسالة.`,`${zero} non-graduates have 0% attendance — they need a call, not a message.`)],
-  ['🚫',T(`طالبة اشتكت قبل كده إن عمل اختبار Outlier جوه المحاضرة بيعرّض الحساب للـ Ban. خلّي الاختبار يتعمل لوحده بعد قراية الدليل، واللي رافض Outlier وجّهه لـ LinkedIn Service أو Mindrift أو Prolific أو منصات العمل الحر.`,`A student said taking the Outlier test during the session risks a ban. Have students take it alone after the guide; those refusing Outlier go to LinkedIn Service, Mindrift, Prolific or freelance platforms.`)],
-  ['🗂️',T(`الأرقام هنا من الداتا اللي اتصدّرت${asof?' في '+esc(asof.toLocaleString('ar-EG',{timeZone:TZ,day:'numeric',month:'long',hour:'numeric',minute:'2-digit'})):''}. أي تقدّم جديد سجّله من 📝 المتابعة عشان الخطة والرسايل تتحدث.`,`Numbers come from the data export${asof?' of '+esc(asof.toLocaleString('en-GB',{timeZone:TZ,day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})):''}. Log new progress in 📝 follow-up so the plan and messages stay current.`)]];
- $('#ins').innerHTML=I.map(x=>`<div class="in"><span class="e">${x[0]}</span><div>${x[1]}</div></div>`).join('')}
-
-/* ---------- DASH ---------- */
-function dash(){const c={};ORDER.forEach(k=>c[k]=0);DATA.st.forEach(s=>c[E(s).stage]++);const mx=Math.max(...Object.values(c));
- $('#fun').innerHTML=ORDER.map(k=>`<div class="fr" data-go="students" data-stage="${k}"><span>${STG[k].i} ${SL(k)}</span><div class="bar"><i style="width:${c[k]/mx*100}%;background:${STG[k].c}"></i></div><b>${N(c[k])}</b></div>`).join('');
- const F=DATA.st.filter(s=>!E(s).grad&&isFocus(s)).sort((a,b)=>prio(a)-prio(b)).slice(0,10);
- $('#focus').innerHTML=F.map(s=>{const e=E(s);return `<div class="in" style="align-items:center"><span class="e">${STG[e.stage].i}</span><div style="flex:1;min-width:0"><b>${esc(nm3(s))}</b><div style="font-size:12px;color:var(--mu)">${SL(e.stage)} · <span dir="ltr">${s.g}</span> · ${T('حضور','att.')} ${N(s.att)}${T('٪','%')}</div></div><a class="btn sm pri" href="${waLink(s)}" target="_blank" rel="noopener" data-wa="${s.id}">${SENT[s.id]?T('✓ تاني','✓ again'):T('ابعت','Send')}</a><button class="btn sm" data-fu="${s.id}">📝</button></div>`}).join('')||`<div class="empty">${T('كله تمام 👌','All clear 👌')}</div>`;
- $('#gcards').innerHTML=GIDS.map(g=>{const G=DATA.groups[g],S=GS(g),i=UI[g];return `<div class="gcard"><div class="top"><div class="ring lg" style="--p:${S.grad/S.total*100};--c:${gcol(g)}"><em>${N(S.grad)}/${N(S.total)}</em></div><div style="min-width:0"><h3>${g}</h3><div class="cm">${esc(G.track)} · ${T('كوتش','coach')} ${esc(G.coach.split(' ').slice(0,2).join(' '))}</div>${i?`<span class="tag ${i.rel==='today'?'today':''}">⏰ ${T('السيشن','session')} ${esc(i.day)} ${esc(i.time)}</span>`:''}</div></div>
-  <div class="stk">${ORDER.map(k=>`<i style="width:${S.c[k]/S.total*100}%;background:${STG[k].c}"></i>`).join('')}</div>
-  <div class="leg">${ORDER.filter(k=>S.c[k]).map(k=>`<span style="--c:${STG[k].c}">${SL(k)} ${N(S.c[k])}</span>`).join('')}</div>
-  <div class="row" style="margin-top:8px"><button class="btn sm" data-go="students" data-g="${g}">💬 ${T('الطلبة','Students')}</button><button class="btn sm" data-go="groups">📣 ${T('رسالة للجروب','Group msg')}</button><button class="btn sm" data-go="coaches">🧑‍🏫 ${T('الكوتش','Coach')}</button><a class="btn sm" href="${G.wa}" target="_blank" rel="noopener">${T('افتح الجروب ↗','Open group ↗')}</a></div></div>`}).join('')}
-
 /* ---------- STUDENTS ---------- */
 let fG='all',fS='all';
 const FILTERS=[['all',['الكل','All']],['focus',['🎯 أولوية','🎯 Priority']],...ORDER.slice().reverse().map(k=>[k,[STG[k].i+' '+STG[k].l[0],STG[k].i+' '+STG[k].l[1]]]),['g',['💪🔥 معاهم Gigs','💪🔥 Have gigs']],['gpend',['⏳ Gigs تحت المراجعة','⏳ Gigs under review']],['noOut',['❓ مش متعلّم إنه سجّل Outlier','❓ Outlier not marked']],['today',['🔴 سيشنهم النهارده','🔴 Session today']],['noreply',['📵 مردش / محتاج مكالمة','📵 No reply / call']],['contacted',['📝 اتكلموا النهارده','📝 Contacted today']],['unsent',['⏳ لسه مابعتلهمش','⏳ Not sent yet']]];
@@ -788,9 +712,9 @@ function exportCSV(){const H=['ID','Name (AR)','Name (EN)','Phone','Group','Stag
  const b=new Blob(['﻿'+[H.map(q).join(','),...rows].join('\n')],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`gigs-plan-${TODAY}.csv`;a.click()}
 
 /* ---------- tabs & events ---------- */
-let TAB=store.get('tab','plan');
+let TAB=store.get('tab','students');if(!['students','groups','coaches'].includes(TAB))TAB='students';
 function setTab(t,scroll=true){TAB=t;store.set('tab',t);$$('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));$$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t));if(scroll)window.scrollTo({top:$('#tabs').offsetTop-8,behavior:'smooth'})}
-function renderAll(){header();plan();dash();renderStudents();renderCongrats();renderGroups();renderCoaches()}
+function renderAll(){header();renderStudents();renderCongrats();renderGroups();renderCoaches()}
 function go(el){const t=el.dataset.go,st=el.dataset.stage||'',pre=el.dataset.pre||'';
  if(t==='csv'){exportCSV();return}
  if(t==='students'){fS=st||'all';fG=el.dataset.g||'all';if(pre&&pre!==CAMP){CAMP=pre;store.set('camp2',CAMP);SENT=store.get(SENTK[CAMP],{});header()}renderStudents()}
@@ -819,8 +743,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.dataset.gt){const g=t.dataset.gt;gTxt[g+(gSel[g]||'alts')]=t.value}
  if(t.dataset.ct){const g=t.dataset.ct;cTxt[g+(cSel[g]||'brief')]=t.value}});
 document.addEventListener('change',e=>{const t=e.target;
- if(t.dataset.plan){PLAN[t.dataset.plan]=t.checked;store.set('plan-done',PLAN);plan()}
- if(t.dataset.daily){const k='daily-'+TODAY,D=store.get(k,{});D[t.dataset.daily]=t.checked;store.set(k,D);plan()}});
+});
 $$('#camp button').forEach(b=>b.onclick=()=>{CAMP=b.dataset.c;store.set('camp2',CAMP);SENT=store.get(SENTK[CAMP],{});renderAll()});
 $('#nextBtn').onclick=()=>{const s=filtered().find(x=>!SENT[x.id]);if(!s){toast(T('خلصت كل اللي في الفلتر ده 🎉','Everyone in this filter is done 🎉'));return}window.open(waLink(s),'_blank');mark(s.id,true);renderAll();toast(T('اتفتح: ','Opened: ')+nm3(s))};
 $('#pvWa').onclick=()=>{const id=$('#pvWa').dataset.id;setTimeout(()=>{mark(id,true);renderAll()},300)};
